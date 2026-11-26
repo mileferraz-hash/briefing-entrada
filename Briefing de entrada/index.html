@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" href="assets/favicon-luneta.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@500&family=Abril+Fatface&display=swap">
 <style>
 /* Aileron (secundária da IDV). Onde a fonte não carregar, cai para Manrope. */
 @font-face{font-family:"Aileron";src:url("https://cdn.jsdelivr.net/npm/@fontsource/aileron/files/aileron-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
@@ -18,21 +18,21 @@
 
 /* Layout: uma pergunta por tela, como uma conversa à noite no observatório. Fundo tinta, texto creme, blobs da IDV. */
 :root{
-  --ink:#06060b; --ink-2:#0c0c16; --ink-3:#13131f;
-  --cream:#f3ecdf; --cream-dim:rgba(243,236,223,.70); --cream-faint:rgba(243,236,223,.46);
-  --line:rgba(243,236,223,.14); --line-2:rgba(243,236,223,.26); --surface:rgba(255,255,255,.04); --surface-2:rgba(255,255,255,.07);
-  --blue:#2f5bea; --violet:#7a5cf2; --lilac:#c9bcff; --ok:#7fe0b0; --err:#ff9a9a;
-  --serif:"Lora",Georgia,"Times New Roman",serif;
-  --sans:"Aileron","Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --r:18px; --ease:cubic-bezier(.2,.7,.2,1);
-  color-scheme:dark;
+ --ink:#06060b; --ink-2:#0c0c16; --ink-3:#13131f;
+ --cream:#f3ecdf; --cream-dim:rgba(243,236,223,.70); --cream-faint:rgba(243,236,223,.46);
+ --line:rgba(243,236,223,.14); --line-2:rgba(243,236,223,.26); --surface:rgba(255,255,255,.04); --surface-2:rgba(255,255,255,.07);
+ --blue:#2f5bea; --violet:#7a5cf2; --lilac:#c9bcff; --ok:#7fe0b0; --err:#ff9a9a;
+ --serif:"Lora",Georgia,"Times New Roman",serif;
+ --sans:"Aileron","Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --r:18px; --ease:cubic-bezier(.2,.7,.2,1);
+ color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 html{background:var(--ink)}
 body{background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:61;background:var(--ink)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ::selection{background:var(--violet);color:#fff}
@@ -46,7 +46,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* topo */
 .top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:60;background:rgba(6,6,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top-in{max-width:880px;margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream)}
 .brand img{height:26px;width:auto}
 .brand span{font-family:var(--serif);font-style:italic;font-size:21px;letter-spacing:-.01em}
@@ -58,8 +58,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* palco */
 .stage{position:relative;z-index:2;min-height:100%;display:flex;flex-direction:column;
-  padding-top:calc(64px + env(safe-area-inset-top,0px));
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+ padding-top:calc(64px + env(safe-area-inset-top,0px));
+ padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .slot{flex:1;display:flex;align-items:center;justify-content:center;padding-block:48px 120px}
 .q{width:100%;max-width:680px;min-width:0}
 .q.enter{animation:inUp .5s var(--ease) both}
@@ -96,7 +96,7 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 /* opções */
 .opts{display:grid;gap:10px;margin-top:30px}
 .opt{display:flex;align-items:center;gap:14px;text-align:left;width:100%;min-height:56px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);
-  transition:border-color .2s,background .2s,transform .2s}
+ transition:border-color .2s,background .2s,transform .2s}
 .opt:hover{border-color:var(--line-2);background:var(--surface-2)}
 .opt:active{transform:scale(.99)}
 .opt .k{flex:0 0 auto;width:28px;height:28px;border-radius:8px;border:1px solid var(--line-2);display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--cream-dim);letter-spacing:0}
@@ -112,7 +112,7 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 /* cards de interesse */
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
 .card{position:relative;overflow:hidden;text-align:left;border:1px solid var(--line);border-radius:20px;padding:20px 20px 22px;background:var(--ink-2);display:flex;flex-direction:column;gap:8px;min-height:150px;
-  transition:border-color .25s,transform .3s var(--ease),background .25s;isolation:isolate}
+ transition:border-color .25s,transform .3s var(--ease),background .25s;isolation:isolate}
 .card::after{content:"";position:absolute;width:240px;height:160px;right:-90px;bottom:-90px;border-radius:50%;filter:blur(44px);background:radial-gradient(closest-side,var(--violet),transparent);opacity:0;transition:opacity .3s;z-index:-1}
 .card:hover{border-color:var(--line-2);transform:translateY(-3px)}
 .card:hover::after{opacity:.5}
@@ -124,10 +124,44 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 .card.wide{grid-column:1/-1;min-height:0}
 @media (max-width:640px){.cards{grid-template-columns:1fr}.card{min-height:0}}
 
+/* escalas de personalidade */
+.scales{display:grid;gap:24px;margin-top:30px}
+.sc-row{display:grid;gap:10px}
+.sc-ends{display:flex;justify-content:space-between;gap:12px;font-family:var(--serif);font-size:19px;line-height:1.2}
+.sc-ends span:last-child{text-align:right}
+.sc-pts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.sc-pt{min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:14px;font-weight:600;color:var(--cream-faint);transition:border-color .2s,background .2s,color .2s}
+.sc-pt:hover{border-color:var(--line-2);color:var(--cream-dim)}
+.sc-pt[aria-checked="true"]{border-color:var(--lilac);background:rgba(122,92,242,.32);color:var(--cream)}
+.sc-legend{font-size:13px;color:var(--cream-faint);margin-top:14px}
+
+/* paleta de cores */
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;margin-top:30px}
+.sw{display:flex;flex-direction:column;gap:8px;padding:8px 8px 10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-align:left;font-size:13px;line-height:1.25;color:var(--cream-dim);transition:border-color .2s,background .2s}
+.sw:hover{border-color:var(--line-2)}
+.sw i{display:block;height:42px;border-radius:9px;border:1px solid rgba(255,255,255,.14)}
+.sw[aria-checked="true"]{border-color:var(--lilac);background:rgba(122,92,242,.18);color:var(--cream)}
+.sw[aria-checked="true"] i{box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--lilac)}
+.sw.none{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:center;min-height:46px;font-size:14px}
+
+/* cards visuais (tipo de logo, estilo, letra) */
+.vcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(186px,1fr));gap:12px;margin-top:30px}
+.vcard{text-align:left;border:1px solid var(--line);border-radius:18px;background:var(--ink-2);padding:9px 9px 14px;display:flex;flex-direction:column;gap:10px;
+ transition:border-color .25s,transform .3s var(--ease),background .25s}
+.vcard:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.vcard .art{height:108px;border-radius:11px;background:var(--cream);color:var(--ink);display:grid;place-items:center;overflow:hidden}
+.vcard .art svg{width:100%;height:100%;display:block}
+.vcard .vt{font-family:var(--serif);font-size:18px;line-height:1.2;padding:0 5px}
+.vcard .vd{font-size:13.5px;color:var(--cream-dim);line-height:1.45;padding:0 5px;margin-top:-4px}
+.vcard[aria-checked="true"]{border-color:var(--lilac);background:var(--ink-3)}
+.vcard[aria-checked="true"] .art{box-shadow:0 0 0 2px var(--lilac)}
+.vcard.none .art{background:var(--surface-2);color:var(--cream-dim)}
+@media (max-width:560px){.vcards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.vcard .art{height:88px}.vcard .vd{display:none}}
+
 /* ações */
 .actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:34px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:16px 26px;border-radius:999px;background:var(--cream);color:var(--ink);
-  transition:transform .25s,box-shadow .25s,opacity .2s;white-space:nowrap}
+ transition:transform .25s,box-shadow .25s,opacity .2s;white-space:nowrap}
 .btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px -10px rgba(122,92,242,.8)}
 .btn[disabled]{opacity:.55;cursor:progress;transform:none;box-shadow:none}
 .btn .arr{transition:transform .25s}
@@ -139,7 +173,7 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 
 /* rodapé de navegação */
 .nav{position:fixed;left:0;right:0;bottom:0;z-index:55;pointer-events:none;
-  padding:0 max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+ padding:0 max(16px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
 .nav-in{max-width:880px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .navbtn{pointer-events:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(12,12,22,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--cream-dim)}
 .navbtn:hover{color:var(--cream);border-color:var(--line-2)}
@@ -181,9 +215,9 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 .toast.on{transform:translate(-50%,0)}
 
 @media (max-width:560px){
-  body{font-size:16px}
-  .slot{padding-block:32px 110px;align-items:flex-start}
-  .brand small{display:none}
+ body{font-size:16px}
+ .slot{padding-block:32px 110px;align-items:flex-start}
+ .brand small{display:none}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -192,27 +226,27 @@ textarea{resize:none;min-height:56px;line-height:1.4;overflow:hidden}
 <div class="blob b" aria-hidden="true"></div>
 
 <header class="top">
-  <div class="top-in">
-    <a class="brand" href="https://curiosahouse.com.br" target="_blank" rel="noopener" aria-label="Curiosa House">
-      <img src="assets/logo-reduzido-creme.png" alt="" onerror="this.remove()">
-      <span>Curiosa<small>house</small></span>
-    </a>
-    <div class="count" id="count" aria-live="polite"></div>
-  </div>
-  <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+ <div class="top-in">
+ <a class="brand" href="https://curiosahouse.com.br" target="_blank" rel="noopener" aria-label="Curiosa House">
+ <img src="assets/logo-reduzido-creme.png" alt="" onerror="this.remove()">
+ <span>Curiosa<small>house</small></span>
+ </a>
+ <div class="count" id="count" aria-live="polite"></div>
+ </div>
+ <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
 </header>
 
 <main class="stage">
-  <div class="slot"><section class="q" id="q" aria-live="polite"></section></div>
+ <div class="slot"><section class="q" id="q" aria-live="polite"></section></div>
 </main>
 
 <nav class="nav" aria-label="Navegação do briefing">
-  <div class="nav-in">
-    <button class="navbtn" id="backBtn" type="button" hidden>
-      <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2L4 7l5 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Voltar
-    </button>
-    <span class="saved" id="saved">Rascunho salvo neste aparelho</span>
-  </div>
+ <div class="nav-in">
+ <button class="navbtn" id="backBtn" type="button" hidden>
+ <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2L4 7l5 5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Voltar
+ </button>
+ <span class="saved" id="saved">Rascunho salvo neste aparelho</span>
+ </div>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -224,101 +258,195 @@ const WHATS = "5519981460819", WHATS_TXT = "(19) 98146-0819", MAIL = "officecuri
 const DRAFT_KEY = "curiosa-briefing-v1";
 const LIVE = /^https:\/\/script\.google\.com\//.test(ENDPOINT);
 
+/* ===================== IDENTIDADE VISUAL: material visual ===================== */
+const SV = (inner)=>`<svg viewBox="0 0 200 110" xmlns="http://www.w3.org/2000/svg">${inner}</svg>`;
+const FT = (fam,extra="")=>`<span style="font-family:${fam};font-size:44px;line-height:1;${extra}">Aa</span>`;
+const NAO_SEI = "Não sei, quero sugestão";
+const ART_NAO_SEI = SV(`<text x="100" y="72" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="50" fill="currentColor">?</text>`);
+
+const LOGO_TIPOS = [
+ {v:"Só o nome", d:"A marca escrita com uma letra bem desenhada.", art:SV(`<text x="100" y="67" text-anchor="middle" font-family="Lora,Georgia,serif" font-style="italic" font-size="38" fill="#06060b">Marca</text>`)},
+ {v:"Símbolo + nome", d:"Um ícone que também funciona sozinho.", art:SV(`<circle cx="52" cy="55" r="19" fill="#7a5cf2"/><circle cx="60" cy="48" r="7" fill="#f3ecdf"/><text x="81" y="64" font-family="Manrope,sans-serif" font-weight="700" font-size="27" fill="#06060b">marca</text>`)},
+ {v:"Emblema ou selo", d:"Nome dentro de uma forma, ar de tradição.", art:SV(`<circle cx="100" cy="55" r="42" fill="none" stroke="#06060b" stroke-width="2.5"/><circle cx="100" cy="55" r="34" fill="none" stroke="#06060b" stroke-width="1"/><path d="M84 42h32" stroke="#06060b" stroke-width="1"/><text x="100" y="61" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="15" letter-spacing="2" fill="#06060b">MARCA</text><text x="100" y="76" text-anchor="middle" font-family="Manrope,sans-serif" font-size="7" letter-spacing="2" fill="#06060b">DESDE 2026</text>`)},
+ {v:"Iniciais (monograma)", d:"As letras da marca viram o símbolo.", art:SV(`<rect x="68" y="23" width="64" height="64" rx="14" fill="#06060b"/><text x="100" y="66" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="30" fill="#f3ecdf">mc</text>`)},
+ {v:"Mascote", d:"Um personagem que representa a marca.", art:SV(`<circle cx="100" cy="57" r="33" fill="#f2b84b"/><circle cx="88" cy="52" r="4" fill="#06060b"/><circle cx="112" cy="52" r="4" fill="#06060b"/><path d="M86 66q14 12 28 0" stroke="#06060b" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M80 28l8 10M120 28l-8 10" stroke="#06060b" stroke-width="3" stroke-linecap="round"/>`)},
+ {v:NAO_SEI, d:"A gente propõe o caminho.", art:ART_NAO_SEI}
+];
+const ESTILOS = [
+ {v:"Minimalista", d:"Pouco elemento, muito respiro.", art:SV(`<circle cx="100" cy="44" r="14" fill="none" stroke="#06060b" stroke-width="1.5"/><text x="100" y="86" text-anchor="middle" font-family="Manrope,sans-serif" font-size="11" letter-spacing="6" fill="#06060b">MARCA</text>`)},
+ {v:"Orgânico e artesanal", d:"Formas naturais, feito à mão.", bg:"#efe3cf", art:SV(`<path d="M62 72c-8-26 18-46 40-38 20 7 40 2 38 24-2 24-34 30-52 26-12-3-22-4-26-12z" fill="#b9814f"/><path d="M98 34c6 14 4 30-6 46" stroke="#4f5d33" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M96 54c10-8 18-8 24-4" stroke="#4f5d33" stroke-width="3" fill="none" stroke-linecap="round"/>`)},
+ {v:"Geométrico", d:"Formas exatas, ordem e equilíbrio.", art:SV(`<rect x="42" y="34" width="38" height="38" fill="#2f5bea"/><circle cx="117" cy="53" r="19" fill="#06060b"/><path d="M144 72l17-38 17 38z" fill="#7a5cf2"/>`)},
+ {v:"Vintage e retrô", d:"Memória afetiva, cara de clássico.", bg:"#efe3cf", art:SV(`<circle cx="100" cy="55" r="38" fill="#c0563b"/><circle cx="100" cy="55" r="31" fill="none" stroke="#efe3cf" stroke-width="1.5" stroke-dasharray="3 3"/><text x="100" y="56" text-anchor="middle" font-family="'Abril Fatface',Georgia,serif" font-size="18" fill="#efe3cf">Marca</text><text x="100" y="70" text-anchor="middle" font-family="Manrope,sans-serif" font-size="7" letter-spacing="2" fill="#efe3cf">EST. 1987</text>`)},
+ {v:"Luxo e elegante", d:"Sofisticado, exclusivo, discreto.", bg:"#0c0c10", art:SV(`<path d="M56 55h24M120 55h24" stroke="#c9a961" stroke-width="1"/><text x="100" y="67" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="34" fill="#c9a961">M</text><text x="100" y="90" text-anchor="middle" font-family="Manrope,sans-serif" font-size="7" letter-spacing="5" fill="#c9a961">MAISON</text>`)},
+ {v:"Tech e futurista", d:"Inovação, digital, movimento.", bg:"#0b1030", art:SV(`<defs><linearGradient id="idvTg" x1="0" x2="1"><stop offset="0" stop-color="#2f5bea"/><stop offset="1" stop-color="#b09bff"/></linearGradient><pattern id="idvDp" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#2a3470"/></pattern></defs><rect width="200" height="110" fill="url(#idvDp)"/><path d="M58 74l28-36 18 22 14-14 24 28" stroke="url(#idvTg)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`)},
+ {v:"Ilustrado e divertido", d:"Leve, colorido, cheio de vida.", bg:"#fff4d6", art:SV(`<circle cx="66" cy="56" r="21" fill="#ff7a59"/><circle cx="59" cy="51" r="2.6" fill="#06060b"/><circle cx="73" cy="51" r="2.6" fill="#06060b"/><path d="M57 60q9 8 18 0" stroke="#06060b" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M104 38q12-16 24 0t24 0" stroke="#2f5bea" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M134 58l5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z" fill="#7a5cf2"/>`)},
+ {v:"Ousado e impactante", d:"Contraste forte, presença marcante.", bg:"#ff3b1f", art:SV(`<text x="100" y="72" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="44" letter-spacing="-2" fill="#06060b">MARCA</text><rect x="22" y="82" width="156" height="6" fill="#06060b"/>`)},
+ {v:NAO_SEI, d:"A gente propõe o caminho.", art:ART_NAO_SEI}
+];
+const FONTES = [
+ {v:"Serifada clássica", d:"Tradição, confiança, elegância.", art:FT("Lora,Georgia,serif")},
+ {v:"Sem serifa moderna", d:"Limpa, direta, atual.", art:FT("Manrope,sans-serif","font-weight:700")},
+ {v:"Manuscrita", d:"Pessoal, afetiva, artesanal.", art:FT("Caveat,cursive","font-size:54px")},
+ {v:"Marcante (display)", d:"Personalidade forte, chama atenção.", art:FT("'Abril Fatface',Georgia,serif")},
+ {v:NAO_SEI, d:"A gente propõe o caminho.", art:ART_NAO_SEI}
+];
+const CORES = [
+ {n:"Preto",c:"#111111"},{n:"Branco",c:"#ffffff"},{n:"Cinza",c:"#8d8d93"},{n:"Bege ou creme",c:"#e9dcc4"},
+ {n:"Marrom",c:"#6b4428"},{n:"Terracota",c:"#c0603f"},{n:"Vermelho",c:"#d62828"},{n:"Vinho",c:"#6d1a2e"},
+ {n:"Laranja",c:"#f07c1e"},{n:"Amarelo",c:"#f4c629"},{n:"Dourado",c:"#c9a961"},{n:"Verde-claro",c:"#9bcf6b"},
+ {n:"Verde-escuro",c:"#1f5136"},{n:"Verde-água",c:"#48c1b0"},{n:"Azul-claro",c:"#7fb8ec"},{n:"Azul royal",c:"#2f5bea"},
+ {n:"Azul-marinho",c:"#14234b"},{n:"Roxo",c:"#6a3fd1"},{n:"Lilás",c:"#c9bcff"},{n:"Rosa",c:"#f2a7c3"},{n:"Pink",c:"#e9327d"}
+];
+const ESCALAS = [
+ {id:"classica",l:"Clássica",r:"Moderna"},
+ {id:"seria",l:"Séria",r:"Divertida"},
+ {id:"sofisticada",l:"Sofisticada",r:"Acessível"},
+ {id:"minimalista",l:"Minimalista",r:"Detalhada"},
+ {id:"discreta",l:"Discreta",r:"Ousada"},
+ {id:"delicada",l:"Delicada",r:"Forte"}
+];
+
 /* ===================== PERGUNTAS ===================== */
 const is = v => a => a.interesse === v;
 const OUTRO = "Outro";
+const isIdvExistente = a => a.interesse==="idv" && /^(Redesign|Ajuste)/.test(a.i_tipo||"");
 const Q = [
-  {id:"intro", type:"intro"},
+ {id:"intro", type:"intro"},
 
-  {id:"nome", sec:"Sobre você", type:"text", label:"Pra começar, qual é o seu nome?", ph:"Seu nome", req:true, auto:"name"},
-  {id:"contato", sec:"Sobre você", type:"group", label:a=>`Prazer, ${first(a.nome)}. Onde a gente te encontra?`, help:"É por aqui que a Jami vai te chamar para marcar a conversa.",
-    fields:[{id:"email",label:"E-mail",kind:"email",ph:"voce@empresa.com",req:true,auto:"email"},{id:"whatsapp",label:"WhatsApp",kind:"tel",ph:"(19) 90000-0000",req:true,auto:"tel"}]},
-  {id:"empresa_g", sec:"Sua empresa", type:"group", label:"Agora, sobre a empresa.",
-    fields:[{id:"empresa",label:"Empresa ou marca",ph:"Nome da empresa",req:true,auto:"organization"},{id:"cargo",label:"Seu papel na empresa",ph:"Ex.: sócia, gerente de marketing",auto:"organization-title"},{id:"segmento",label:"O que a empresa faz",ph:"Ex.: escola de negócios, indústria de alimentos"}]},
-  {id:"perfis", sec:"Sua empresa", type:"group", label:"Quais são os perfis da empresa?", help:"A gente dá uma olhada antes da reunião. Preencha o que tiver.",
-    fields:[{id:"instagram",label:"Instagram",ph:"suaempresa",pre:"@"},{id:"site",label:"Site",ph:"suaempresa.com.br",kind:"url"},{id:"outros_perfis",label:"LinkedIn ou outro perfil",ph:"Link ou @"}]},
-  {id:"origem", sec:"Sua empresa", type:"choice", label:"Como você chegou até a Curiosa?", options:["Indicação","Instagram","LinkedIn","Num evento","Google",OUTRO], other:true},
+ {id:"nome", sec:"Sobre você", type:"text", label:"Pra começar, qual é o seu nome?", ph:"Seu nome", req:true, auto:"name"},
+ {id:"contato", sec:"Sobre você", type:"group", label:a=>`Prazer, ${first(a.nome)}. Onde a gente te encontra?`, help:"É por aqui que a Jami vai te chamar para marcar a conversa.",
+ fields:[{id:"email",label:"E-mail",kind:"email",ph:"voce@empresa.com",req:true,auto:"email"},{id:"whatsapp",label:"WhatsApp",kind:"tel",ph:"(19) 90000-0000",req:true,auto:"tel"}]},
+ {id:"empresa_g", sec:"Sua empresa", type:"group", label:"Agora, sobre a empresa.",
+ fields:[{id:"empresa",label:"Empresa ou marca",ph:"Nome da empresa",req:true,auto:"organization"},{id:"cargo",label:"Seu papel na empresa",ph:"Ex.: sócia, gerente de marketing",auto:"organization-title"},{id:"segmento",label:"O que a empresa faz",ph:"Ex.: escola de negócios, indústria de alimentos"}]},
+ {id:"perfis", sec:"Sua empresa", type:"group", label:"Quais são os perfis da empresa?", help:"A gente dá uma olhada antes da reunião. Preencha o que tiver.",
+ fields:[{id:"instagram",label:"Instagram",ph:"suaempresa",pre:"@"},{id:"site",label:"Site",ph:"suaempresa.com.br",kind:"url"},{id:"outros_perfis",label:"LinkedIn ou outro perfil",ph:"Link ou @"}]},
+ {id:"origem", sec:"Sua empresa", type:"choice", label:"Como você chegou até a Curiosa?", options:["Indicação","Instagram","LinkedIn","Num evento","Google",OUTRO], other:true},
 
-  {id:"interesse", sec:"O que você precisa", type:"cards", label:"Do que você está precisando agora?", help:"Escolha o que mais se aproxima. Se for mais de uma coisa, fique com a principal e conte o resto no final.", req:true,
-    options:[
-      {v:"evento", k:"Eventos", t:"Divulgação de ponta a ponta para o meu evento", d:"Do pré ao pós: público aquecido antes, ativação e captação no dia, conteúdo que continua vendendo depois."},
-      {v:"360", k:"Estratégia", t:"Estratégia de marketing 360", d:"Redes, mídia paga, e-mail, WhatsApp, site e vendas contando a mesma história, com metas e dados guiando as decisões."},
-      {v:"campanha", k:"Criação", t:"Campanha publicitária", d:"Conceito criativo, manifesto e atos planejados para mover um número: lembrança de marca, leads ou vendas."},
-      {v:"gtm", k:"Lançamento", t:"Go to market", d:"Levar um produto ou serviço novo ao mercado com pesquisa, posicionamento, mensagem e time comercial preparado para vender."},
-      {v:"outro", k:"Outro", t:"Outra coisa, ou ainda não sei", d:"Tudo bem. Você conta com as suas palavras e a gente descobre junto.", wide:true}
-    ]},
+ {id:"interesse", sec:"O que você precisa", type:"cards", label:"Do que você está precisando agora?", help:"Escolha o que mais se aproxima. Se for mais de uma coisa, fique com a principal e conte o resto no final.", req:true,
+ options:[
+ {v:"evento", k:"Eventos", t:"Divulgação de ponta a ponta para o meu evento", d:"Do pré ao pós: público aquecido antes, ativação e captação no dia, conteúdo que continua vendendo depois."},
+ {v:"360", k:"Estratégia", t:"Estratégia de marketing 360", d:"Redes, mídia paga, e-mail, WhatsApp, site e vendas contando a mesma história, com metas e dados guiando as decisões."},
+ {v:"campanha", k:"Criação", t:"Campanha publicitária", d:"Conceito criativo, manifesto e atos planejados para mover um número: lembrança de marca, leads ou vendas."},
+ {v:"gtm", k:"Lançamento", t:"Go to market", d:"Levar um produto ou serviço novo ao mercado com pesquisa, posicionamento, mensagem e time comercial preparado para vender."},
+ {v:"idv", k:"Marca", t:"Preciso de uma identidade visual", d:"Logo, cores, tipografia e o jeito da marca aparecer no mundo. Um roteiro guiado para o design entender você de primeira."},
+ {v:"outro", k:"Outro", t:"Outra coisa, ou ainda não sei", d:"Tudo bem. Você conta com as suas palavras e a gente descobre junto."}
+ ]},
 
-  /* ---- Evento ---- */
-  {id:"ev_nome", sec:"Seu evento", show:is("evento"), type:"text", label:"Qual é o nome do evento?", ph:"Nome do evento", req:true},
-  {id:"ev_tipo", sec:"Seu evento", show:is("evento"), type:"choice", label:"Que tipo de evento é?", req:true, other:true,
-    options:["Feira ou expo","Summit, congresso ou conferência","Evento corporativo ou de relacionamento","Show ou festival","Curso, workshop ou imersão",OUTRO]},
-  {id:"ev_quando", sec:"Seu evento", show:is("evento"), type:"group", label:"Quando e onde ele acontece?",
-    fields:[{id:"ev_data",label:"Data de início",kind:"date",req:true},{id:"ev_local",label:"Cidade e local",ph:"Ex.: São Paulo, Expo Center Norte",req:true}]},
-  {id:"ev_edicao", sec:"Seu evento", show:is("evento"), type:"choice", label:"É a primeira edição?", req:true, options:["Sim, é a primeira","Não, já teve edições anteriores"]},
-  {id:"ev_anterior", sec:"Seu evento", show:a=>a.interesse==="evento"&&/^Não/.test(a.ev_edicao||""), type:"textarea", label:"Como foi a última edição?", help:"Público, vendas, o que funcionou e o que você mudaria. Números ajudam muito.", ph:"Ex.: 1.800 inscritos, 60% vieram de indicação..."},
-  {id:"ev_qtd", sec:"Seu evento", show:is("evento"), type:"choice", label:"Quantas pessoas você espera?", req:true, options:["Até 200","De 200 a 1.000","De 1.000 a 5.000","Mais de 5.000"]},
-  {id:"ev_perfil", sec:"Seu evento", show:is("evento"), type:"textarea", label:"E quem são essas pessoas?", help:"Cargo, setor, região, o que elas vão buscar no evento.", ph:"Ex.: gestores de RH de empresas médias do interior de SP", req:true},
-  {id:"ev_objetivos", sec:"Seu evento", show:is("evento"), type:"multi", label:"O que a divulgação precisa entregar?", help:"Marque quantas quiser.", req:true, other:true,
-    options:["Vender ingressos ou inscrições","Atrair expositores e patrocinadores","Gerar leads para o negócio","Fortalecer a marca do evento","Engajar uma comunidade",OUTRO]},
-  {id:"ev_fases", sec:"Seu evento", show:is("evento"), type:"multi", label:"Em que fases você quer a Curiosa junto?", help:"Marque quantas quiser.", req:true,
-    options:["Pré-evento: aquecer e vender","Durante: ativação, cobertura e captação","Pós-evento: conteúdo e relacionamento"]},
-  {id:"ev_pronto", sec:"Seu evento", show:is("evento"), type:"multi", label:"O que já existe hoje?", help:"Marque quantas quiser.", none:"Nada disso ainda",
-    options:["Site ou landing page","Identidade visual do evento","Redes sociais do evento","Base de contatos","Verba de mídia definida","Nada disso ainda"]},
+ /* ---- Evento ---- */
+ {id:"ev_nome", sec:"Seu evento", show:is("evento"), type:"text", label:"Qual é o nome do evento?", ph:"Nome do evento", req:true},
+ {id:"ev_tipo", sec:"Seu evento", show:is("evento"), type:"choice", label:"Que tipo de evento é?", req:true, other:true,
+ options:["Feira ou expo","Summit, congresso ou conferência","Evento corporativo ou de relacionamento","Show ou festival","Curso, workshop ou imersão",OUTRO]},
+ {id:"ev_quando", sec:"Seu evento", show:is("evento"), type:"group", label:"Quando e onde ele acontece?",
+ fields:[{id:"ev_data",label:"Data de início",kind:"date",req:true},{id:"ev_local",label:"Cidade e local",ph:"Ex.: São Paulo, Expo Center Norte",req:true}]},
+ {id:"ev_edicao", sec:"Seu evento", show:is("evento"), type:"choice", label:"É a primeira edição?", req:true, options:["Sim, é a primeira","Não, já teve edições anteriores"]},
+ {id:"ev_anterior", sec:"Seu evento", show:a=>a.interesse==="evento"&&/^Não/.test(a.ev_edicao||""), type:"textarea", label:"Como foi a última edição?", help:"Público, vendas, o que funcionou e o que você mudaria. Números ajudam muito.", ph:"Ex.: 1.800 inscritos, 60% vieram de indicação..."},
+ {id:"ev_qtd", sec:"Seu evento", show:is("evento"), type:"choice", label:"Quantas pessoas você espera?", req:true, options:["Até 200","De 200 a 1.000","De 1.000 a 5.000","Mais de 5.000"]},
+ {id:"ev_perfil", sec:"Seu evento", show:is("evento"), type:"textarea", label:"E quem são essas pessoas?", help:"Cargo, setor, região, o que elas vão buscar no evento.", ph:"Ex.: gestores de RH de empresas médias do interior de SP", req:true},
+ {id:"ev_objetivos", sec:"Seu evento", show:is("evento"), type:"multi", label:"O que a divulgação precisa entregar?", help:"Marque quantas quiser.", req:true, other:true,
+ options:["Vender ingressos ou inscrições","Atrair expositores e patrocinadores","Gerar leads para o negócio","Fortalecer a marca do evento","Engajar uma comunidade",OUTRO]},
+ {id:"ev_fases", sec:"Seu evento", show:is("evento"), type:"multi", label:"Em que fases você quer a Curiosa junto?", help:"Marque quantas quiser.", req:true,
+ options:["Pré-evento: aquecer e vender","Durante: ativação, cobertura e captação","Pós-evento: conteúdo e relacionamento"]},
+ {id:"ev_pronto", sec:"Seu evento", show:is("evento"), type:"multi", label:"O que já existe hoje?", help:"Marque quantas quiser.", none:"Nada disso ainda",
+ options:["Site ou landing page","Identidade visual do evento","Redes sociais do evento","Base de contatos","Verba de mídia definida","Nada disso ainda"]},
 
-  /* ---- Marketing 360 ---- */
-  {id:"m_momento", sec:"Marketing 360", show:is("360"), type:"choice", label:"Em que momento a empresa está?", req:true,
-    options:["Começando agora","Crescendo e precisando organizar","Estável, querendo escalar","Mudando de posicionamento"]},
-  {id:"m_canais", sec:"Marketing 360", show:is("360"), type:"multi", label:"Quais canais a empresa usa hoje?", help:"Marque quantas quiser.", none:"Nenhum ainda",
-    options:["Instagram","LinkedIn","TikTok","YouTube","Site ou blog","E-mail marketing","WhatsApp","Mídia paga","Eventos","Imprensa","Ponto de venda ou offline","Nenhum ainda"]},
-  {id:"m_quem", sec:"Marketing 360", show:is("360"), type:"choice", label:"Quem cuida do marketing hoje?", req:true,
-    options:["Um time interno","Uma agência","Freelancers","Eu, no meio da correria","Ninguém, por enquanto"]},
-  {id:"m_dor", sec:"Marketing 360", show:is("360"), type:"choice", label:"Qual frase mais parece com o seu dia a dia?", req:true, other:true,
-    options:["Pouca gente conhece a marca","Chegam contatos, mas poucos compram","Cada canal fala uma coisa","Não sei o que dá resultado","Falta tempo e gente para executar",OUTRO]},
-  {id:"m_medicao", sec:"Marketing 360", show:is("360"), type:"choice", label:"Vocês acompanham os resultados do marketing?", req:true,
-    options:["Sim, com metas e dashboard","Mais ou menos, olhamos de vez em quando","Ainda não"]},
-  {id:"m_meta", sec:"Marketing 360", show:is("360"), type:"textarea", label:"Onde você quer estar daqui a 6 meses?", help:"Se tiver um número, melhor ainda: faturamento, leads, clientes novos.", ph:"Ex.: dobrar os leads qualificados do site", req:true},
+ /* ---- Marketing 360 ---- */
+ {id:"m_momento", sec:"Marketing 360", show:is("360"), type:"choice", label:"Em que momento a empresa está?", req:true,
+ options:["Começando agora","Crescendo e precisando organizar","Estável, querendo escalar","Mudando de posicionamento"]},
+ {id:"m_canais", sec:"Marketing 360", show:is("360"), type:"multi", label:"Quais canais a empresa usa hoje?", help:"Marque quantas quiser.", none:"Nenhum ainda",
+ options:["Instagram","LinkedIn","TikTok","YouTube","Site ou blog","E-mail marketing","WhatsApp","Mídia paga","Eventos","Imprensa","Ponto de venda ou offline","Nenhum ainda"]},
+ {id:"m_quem", sec:"Marketing 360", show:is("360"), type:"choice", label:"Quem cuida do marketing hoje?", req:true,
+ options:["Um time interno","Uma agência","Freelancers","Eu, no meio da correria","Ninguém, por enquanto"]},
+ {id:"m_dor", sec:"Marketing 360", show:is("360"), type:"choice", label:"Qual frase mais parece com o seu dia a dia?", req:true, other:true,
+ options:["Pouca gente conhece a marca","Chegam contatos, mas poucos compram","Cada canal fala uma coisa","Não sei o que dá resultado","Falta tempo e gente para executar",OUTRO]},
+ {id:"m_medicao", sec:"Marketing 360", show:is("360"), type:"choice", label:"Vocês acompanham os resultados do marketing?", req:true,
+ options:["Sim, com metas e dashboard","Mais ou menos, olhamos de vez em quando","Ainda não"]},
+ {id:"m_meta", sec:"Marketing 360", show:is("360"), type:"textarea", label:"Onde você quer estar daqui a 6 meses?", help:"Se tiver um número, melhor ainda: faturamento, leads, clientes novos.", ph:"Ex.: dobrar os leads qualificados do site", req:true},
 
-  /* ---- Campanha ---- */
-  {id:"c_objetivo", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"O que essa campanha precisa mover?", req:true, other:true,
-    options:["Lembrança de marca","Geração de leads","Vendas ou matrículas","Lançamento de produto","Reposicionamento de marca",OUTRO]},
-  {id:"c_escopo", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"A campanha é sobre o quê?", req:true, options:["A marca como um todo","Um produto, curso ou linha específica"]},
-  {id:"c_produto", sec:"Sua campanha", show:a=>a.interesse==="campanha"&&/^Um produto/.test(a.c_escopo||""), type:"text", label:"Qual produto, curso ou linha?", ph:"Nome e uma frase sobre ele", req:true},
-  {id:"c_ideia", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"Como está a ideia hoje?", req:true,
-    options:["Começando do zero","Tenho uma ideia, preciso desenvolver","Já tenho o conceito, preciso de execução e mídia"]},
-  {id:"c_canais", sec:"Sua campanha", show:is("campanha"), type:"multi", label:"Onde você imagina essa campanha?", help:"Marque quantas quiser.", none:"Ainda não sei",
-    options:["Redes sociais","Mídia paga digital","Influenciadores","Outdoor e mídia exterior","TV ou rádio","Ponto de venda","Eventos","Ainda não sei"]},
-  {id:"c_periodo", sec:"Sua campanha", show:is("campanha"), type:"text", label:"Quando ela precisa estar no ar?", ph:"Ex.: de março a maio de 2027", req:true},
-  {id:"c_refs", sec:"Sua campanha", show:is("campanha"), type:"textarea", label:"Tem alguma campanha que você admira?", help:"De qualquer marca. Conta o que chamou a sua atenção. Pode pular.", ph:"Nome da campanha ou link"},
+ /* ---- Campanha ---- */
+ {id:"c_objetivo", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"O que essa campanha precisa mover?", req:true, other:true,
+ options:["Lembrança de marca","Geração de leads","Vendas ou matrículas","Lançamento de produto","Reposicionamento de marca",OUTRO]},
+ {id:"c_escopo", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"A campanha é sobre o quê?", req:true, options:["A marca como um todo","Um produto, curso ou linha específica"]},
+ {id:"c_produto", sec:"Sua campanha", show:a=>a.interesse==="campanha"&&/^Um produto/.test(a.c_escopo||""), type:"text", label:"Qual produto, curso ou linha?", ph:"Nome e uma frase sobre ele", req:true},
+ {id:"c_ideia", sec:"Sua campanha", show:is("campanha"), type:"choice", label:"Como está a ideia hoje?", req:true,
+ options:["Começando do zero","Tenho uma ideia, preciso desenvolver","Já tenho o conceito, preciso de execução e mídia"]},
+ {id:"c_canais", sec:"Sua campanha", show:is("campanha"), type:"multi", label:"Onde você imagina essa campanha?", help:"Marque quantas quiser.", none:"Ainda não sei",
+ options:["Redes sociais","Mídia paga digital","Influenciadores","Outdoor e mídia exterior","TV ou rádio","Ponto de venda","Eventos","Ainda não sei"]},
+ {id:"c_periodo", sec:"Sua campanha", show:is("campanha"), type:"text", label:"Quando ela precisa estar no ar?", ph:"Ex.: de março a maio de 2027", req:true},
+ {id:"c_refs", sec:"Sua campanha", show:is("campanha"), type:"textarea", label:"Tem alguma campanha que você admira?", help:"De qualquer marca. Conta o que chamou a sua atenção. Pode pular.", ph:"Nome da campanha ou link"},
 
-  /* ---- Go to market ---- */
-  {id:"g_produto", sec:"Go to market", show:is("gtm"), type:"textarea", label:"O que vocês vão lançar?", help:"Em poucas linhas: o que é e que problema resolve.", req:true},
-  {id:"g_estagio", sec:"Go to market", show:is("gtm"), type:"choice", label:"Em que estágio está?", req:true,
-    options:["Ainda é uma ideia","Protótipo ou MVP","Pronto para lançar","Já lançado, mas não decolou"]},
-  {id:"g_mercado", sec:"Go to market", show:is("gtm"), type:"choice", label:"Para quem vocês vendem?", req:true, options:["Empresas (B2B)","Consumidor final (B2C)","Os dois"]},
-  {id:"g_cliente", sec:"Go to market", show:is("gtm"), type:"textarea", label:"Quem é o cliente ideal?", help:"Cargo, tamanho da empresa, perfil. O que você souber já ajuda.", req:true},
-  {id:"g_tem", sec:"Go to market", show:is("gtm"), type:"multi", label:"O que já está definido?", help:"Marque quantas quiser.", none:"Nada disso ainda",
-    options:["Pesquisa de mercado","Cliente ideal ou persona","Posicionamento e mensagem","Preço","Time comercial","Materiais de venda","Nada disso ainda"]},
-  {id:"g_data", sec:"Go to market", show:is("gtm"), type:"text", label:"Quando é o lançamento?", ph:"Ex.: abril de 2027, ou ainda sem data", req:true},
-  {id:"g_conc", sec:"Go to market", show:is("gtm"), type:"textarea", label:"Quem são os concorrentes ou as alternativas?", help:"O que o cliente usa hoje no lugar do seu produto. Pode pular."},
+ /* ---- Go to market ---- */
+ {id:"g_produto", sec:"Go to market", show:is("gtm"), type:"textarea", label:"O que vocês vão lançar?", help:"Em poucas linhas: o que é e que problema resolve.", req:true},
+ {id:"g_estagio", sec:"Go to market", show:is("gtm"), type:"choice", label:"Em que estágio está?", req:true,
+ options:["Ainda é uma ideia","Protótipo ou MVP","Pronto para lançar","Já lançado, mas não decolou"]},
+ {id:"g_mercado", sec:"Go to market", show:is("gtm"), type:"choice", label:"Para quem vocês vendem?", req:true, options:["Empresas (B2B)","Consumidor final (B2C)","Os dois"]},
+ {id:"g_cliente", sec:"Go to market", show:is("gtm"), type:"textarea", label:"Quem é o cliente ideal?", help:"Cargo, tamanho da empresa, perfil. O que você souber já ajuda.", req:true},
+ {id:"g_tem", sec:"Go to market", show:is("gtm"), type:"multi", label:"O que já está definido?", help:"Marque quantas quiser.", none:"Nada disso ainda",
+ options:["Pesquisa de mercado","Cliente ideal ou persona","Posicionamento e mensagem","Preço","Time comercial","Materiais de venda","Nada disso ainda"]},
+ {id:"g_data", sec:"Go to market", show:is("gtm"), type:"text", label:"Quando é o lançamento?", ph:"Ex.: abril de 2027, ou ainda sem data", req:true},
+ {id:"g_conc", sec:"Go to market", show:is("gtm"), type:"textarea", label:"Quem são os concorrentes ou as alternativas?", help:"O que o cliente usa hoje no lugar do seu produto. Pode pular."},
 
-  /* ---- Outro ---- */
-  {id:"o_desafio", sec:"Seu desafio", show:is("outro"), type:"textarea", label:"Conta com as suas palavras: qual é o desafio?", help:"Sem formalidade. Escreva como contaria num café.", req:true},
-  {id:"o_tentou", sec:"Seu desafio", show:is("outro"), type:"textarea", label:"O que já foi tentado até aqui?", help:"Pode pular se ainda não começou."},
+ /* ---- Identidade visual ---- */
+ {id:"i_nome", sec:"Sua marca", show:is("idv"), type:"text", label:"Qual é o nome da marca, exatamente como deve aparecer no logo?", help:"Com acentos, maiúsculas e minúsculas do jeito certo.", ph:"Nome da marca", req:true},
+ {id:"i_slogan", sec:"Sua marca", show:is("idv"), type:"text", label:"Tem slogan ou frase que acompanha a marca?", help:"Só se ela precisar aparecer junto do logo. Pode pular.", ph:"Ex.: Marketing que gera receita"},
+ {id:"i_tipo", sec:"Sua marca", show:is("idv"), type:"choice", label:"É uma marca nova ou já existe?", req:true,
+ options:["Marca nova, do zero","Redesign de uma marca que já existe","Ajuste leve no logo atual"]},
+ {id:"i_atual", sec:"Sua marca", show:isIdvExistente, type:"textarea", label:"Onde a gente vê o logo atual?", help:"Cole um link: site, Instagram ou uma pasta no Google Drive com o arquivo.", ph:"Link do logo atual", req:true},
+ {id:"i_atual_gosta", sec:"Sua marca", show:isIdvExistente, type:"textarea", label:"O que você gosta no logo atual e precisa ser mantido?", help:"Cor, símbolo, letra, alguma ideia por trás. Pode ser \"nada\".", ph:"Ex.: a cor verde e o desenho da folha"},
+ {id:"i_atual_nao", sec:"Sua marca", show:isIdvExistente, type:"textarea", label:"E o que te incomoda nele hoje?", ph:"Ex.: parece antigo, não lê bem pequeno no Instagram"},
+ {id:"i_faz", sec:"Sua marca", show:is("idv"), type:"textarea", label:"Em uma ou duas frases: o que a marca faz e para quem?", ph:"Ex.: cafeteria de bairro com grãos especiais para quem trabalha por perto", req:true},
+ {id:"i_fase", sec:"Sua marca", show:is("idv"), type:"choice", label:"Em que fase a marca está?", req:true,
+ options:["Ainda é uma ideia","Lançando agora","Até 2 anos de mercado","Consolidada, há mais de 2 anos"]},
+ {id:"i_motivo", sec:"Sua marca", show:is("idv"), type:"textarea", label:"Por que mexer na marca agora?", help:"O que motivou: lançamento, mudança de público, a marca ficou pequena para o negócio... Pode pular."},
 
-  /* ---- Fechamento ---- */
-  {id:"f_prazo", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:"Quando você precisa começar?", req:true,
-    options:["O quanto antes","No próximo mês","Em 2 a 3 meses","Ainda sem data"]},
-  {id:"f_invest", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:"Qual é o investimento previsto para o projeto?", help:"Ajuda a desenhar uma proposta realista. Não é compromisso.", req:true,
-    options:["Até R$ 5 mil","De R$ 5 mil a R$ 15 mil","De R$ 15 mil a R$ 40 mil","Acima de R$ 40 mil","Ainda não definimos"]},
-  {id:"f_decisor", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:"Quem decide a contratação?", req:true,
-    options:["Eu","Eu e mais alguém (sócio ou diretoria)","Um comitê ou outra área"]},
-  {id:"f_sucesso", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"textarea", label:"Daqui a alguns meses, o que faria você dizer que valeu a pena?", ph:"Ex.: casa cheia e 300 leads qualificados para o time comercial", req:true},
-  {id:"f_extra", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"textarea", label:"Mais alguma coisa que a gente precisa saber antes da conversa?", help:"Pode pular."},
+ {id:"i_publico", sec:"Público e mercado", show:is("idv"), type:"textarea", label:"Quem é o cliente ideal da marca?", help:"Idade, perfil, o que valoriza, como compra. O que você souber já ajuda.", ph:"Ex.: mulheres de 30 a 50 anos, exigentes, compram pelo Instagram", req:true},
+ {id:"i_onde", sec:"Público e mercado", show:is("idv"), type:"multi", label:"Onde a marca mais vai aparecer?", help:"Marque quantas quiser. Isso muda como o logo é desenhado.", req:true, other:true,
+ options:["Instagram e redes sociais","Site ou app","Embalagem ou rótulo","Fachada ou ponto de venda","Uniforme","Papelaria e cartão","Veículos","Eventos e estandes","Produto físico",OUTRO]},
+ {id:"i_conc", sec:"Público e mercado", show:is("idv"), type:"textarea", label:"Quem são os seus concorrentes?", help:"Nomes, @ ou links. Pode pular.", ph:"Ex.: @concorrente1, @concorrente2"},
+ {id:"i_dif", sec:"Público e mercado", show:is("idv"), type:"textarea", label:"No que você quer ser diferente deles?", help:"Pode pular."},
 
-  {id:"review", type:"review"},
-  {id:"done", type:"done"}
+ {id:"i_palavras", sec:"O que a marca quer passar", show:is("idv"), type:"group", label:"Se a marca fosse resumida em 3 palavras, quais seriam?", help:"Pense no que você quer que as pessoas sintam, não no que a empresa vende.",
+ fields:[{id:"i_p1",label:"Palavra 1",ph:"Ex.: acolhedora",req:true},{id:"i_p2",label:"Palavra 2",ph:"Ex.: confiável",req:true},{id:"i_p3",label:"Palavra 3",ph:"Ex.: ousada",req:true}]},
+ {id:"i_escalas", sec:"O que a marca quer passar", show:is("idv"), type:"scale", label:"Onde a sua marca fica em cada linha?", help:"1 é bem perto da palavra da esquerda, 5 bem perto da direita. 3 é o meio-termo.", req:true, items:ESCALAS},
+ {id:"i_pessoa", sec:"O que a marca quer passar", show:is("idv"), type:"textarea", label:"Se a marca fosse uma pessoa, como ela seria?", help:"Idade, jeito de falar, como se veste, onde estaria num sábado à tarde. Pode pular.", ph:"Ex.: uma mulher de 40 anos, segura, bem-humorada, que recebe os amigos em casa"},
+ {id:"i_sentir", sec:"O que a marca quer passar", show:is("idv"), type:"textarea", label:"Que sensação alguém deve ter ao ver o logo pela primeira vez?", help:"Pode pular.", ph:"Ex.: \"aqui eu posso confiar\""},
+
+ {id:"i_nao", sec:"O que não passar", show:is("idv"), type:"textarea", label:"O que a sua marca não pode parecer de jeito nenhum?", help:"Às vezes é mais fácil começar pelo que você não quer.", ph:"Ex.: barata, infantil, fria, genérica, séria demais", req:true},
+ {id:"i_cliches", sec:"O que não passar", show:is("idv"), type:"textarea", label:"Que clichês do seu setor você quer evitar?", help:"Ex.: dente em dentista, folhinha em produto natural, prédio em construtora. Pode pular."},
+ {id:"i_proibido", sec:"O que não passar", show:is("idv"), type:"textarea", label:"Tem alguma cor, símbolo ou estilo proibido?", help:"Por gosto, por ser do concorrente ou por qualquer outro motivo. Pode pular."},
+
+ {id:"i_tipologo", sec:"Estética", show:is("idv"), type:"visual", label:"Que tipo de logo te atrai mais?", help:"Escolha até 2.", max:2, none:NAO_SEI, options:LOGO_TIPOS},
+ {id:"i_estilo", sec:"Estética", show:is("idv"), type:"visual", label:"Qual estilo visual mais combina com a marca?", help:"Escolha até 2. São só direções, não o logo final.", max:2, none:NAO_SEI, options:ESTILOS},
+ {id:"i_fonte", sec:"Estética", show:is("idv"), type:"visual", label:"Que tipo de letra te agrada?", help:"Escolha até 2.", max:2, none:NAO_SEI, options:FONTES},
+ {id:"i_cores", sec:"Estética", show:is("idv"), type:"colors", label:"Quais cores te agradam para a marca?", help:"Toque em quantas quiser. Se tiver um tom específico, escreva no campo abaixo.", none:"Sem preferência, quero sugestão", req:true},
+ {id:"i_cores_nao", sec:"Estética", show:is("idv"), type:"colors", label:"E quais cores você não quer de jeito nenhum?", help:"Pode pular.", ph:"Ex.: nada de laranja, lembra o concorrente"},
+ {id:"i_cor_obrig", sec:"Estética", show:is("idv"), type:"text", label:"Existe alguma cor obrigatória?", help:"Ex.: a cor da franquia, da tradição da família. Pode pular.", ph:"Qual cor e por quê"},
+ {id:"i_ideia", sec:"Estética", show:is("idv"), type:"textarea", label:"Já tem algum símbolo ou ideia em mente?", help:"Um desenho, um elemento, uma história por trás do nome. Pode pular."},
+
+ {id:"i_refs", sec:"Referências", show:is("idv"), type:"textarea", label:"Que marcas ou logos você admira, de qualquer setor?", help:"Cole links ou escreva os nomes, um por linha, e conte o que te chama atenção em cada um.", ph:"Ex.: Aesop, pela elegância simples\nhttps://...", req:true},
+ {id:"i_refs_nao", sec:"Referências", show:is("idv"), type:"textarea", label:"E alguma referência que você não gosta?", help:"Saber o que não agrada ajuda tanto quanto. Pode pular.", ph:"Nome ou link, e o porquê"},
+ {id:"i_moodboard", sec:"Referências", show:is("idv"), type:"text", kind:"url", label:"Tem uma pasta no Pinterest, no Drive ou um moodboard?", help:"Pode pular.", ph:"Cole o link"},
+
+ {id:"i_entregas", sec:"Entregas", show:is("idv"), type:"multi", label:"Além do logo, do que você precisa?", help:"Marque quantas quiser.", req:true, none:"Só o logo por enquanto",
+ options:["Paleta de cores","Tipografia","Manual de marca","Papelaria (cartão, papel timbrado)","Templates para redes sociais","Assinatura de e-mail","Embalagem ou rótulo","Fachada ou sinalização","Uniforme","Só o logo por enquanto"]},
+
+ /* ---- Outro ---- */
+ {id:"o_desafio", sec:"Seu desafio", show:is("outro"), type:"textarea", label:"Conta com as suas palavras: qual é o desafio?", help:"Sem formalidade. Escreva como contaria num café.", req:true},
+ {id:"o_tentou", sec:"Seu desafio", show:is("outro"), type:"textarea", label:"O que já foi tentado até aqui?", help:"Pode pular se ainda não começou."},
+
+ /* ---- Fechamento ---- */
+ {id:"f_prazo", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:"Quando você precisa começar?", req:true,
+ options:["O quanto antes","No próximo mês","Em 2 a 3 meses","Ainda sem data"]},
+ {id:"f_invest", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:"Qual é o investimento previsto para o projeto?", help:"Ajuda a desenhar uma proposta realista. Não é compromisso.", req:true,
+ options:["Até R$ 5 mil","De R$ 5 mil a R$ 15 mil","De R$ 15 mil a R$ 40 mil","Acima de R$ 40 mil","Ainda não definimos"]},
+ {id:"f_decisor", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"choice", label:a=>a.interesse==="idv"?"Quem aprova a marca no final?":"Quem decide a contratação?", req:true,
+ options:["Eu","Eu e mais alguém (sócio ou diretoria)","Um comitê ou outra área"]},
+ {id:"f_sucesso", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"textarea", label:"Daqui a alguns meses, o que faria você dizer que valeu a pena?", ph:"Ex.: casa cheia e 300 leads qualificados para o time comercial", req:true},
+ {id:"f_extra", sec:"Prazo e investimento", show:a=>!!a.interesse, type:"textarea", label:"Mais alguma coisa que a gente precisa saber antes da conversa?", help:"Pode pular."},
+
+ {id:"review", type:"review"},
+ {id:"done", type:"done"}
 ];
-const INTEREST_NAME = {evento:"Divulgação de ponta a ponta para evento","360":"Estratégia de marketing 360",campanha:"Campanha publicitária",gtm:"Go to market",outro:"Outro / ainda não sei"};
+const INTEREST_NAME = {evento:"Divulgação de ponta a ponta para evento","360":"Estratégia de marketing 360",campanha:"Campanha publicitária",gtm:"Go to market",idv:"Identidade visual (logo e marca)",outro:"Outro / ainda não sei"};
 
 /* ===================== ESTADO ===================== */
 let A = {}, cur = "intro", dir = 1, hist = [];
@@ -340,276 +468,360 @@ const ICON_CHECK = '<svg class="chk" viewBox="0 0 20 20" aria-hidden="true"><pat
 function letter(i){ return String.fromCharCode(65+i); }
 
 function render(){
-  const list = visible(); let q = list.find(x=>x.id===cur);
-  if(!q){ q=list[0]; cur=q.id; }
-  const st = steps(), idx = st.findIndex(x=>x.id===cur);
-  const total = st.length;
-  // topo
-  const count=$("#count"), fill=$("#barFill");
-  if(q.type==="intro"){ count.textContent=""; fill.style.width="0%"; }
-  else if(q.type==="review"){ count.innerHTML="Revisão"; fill.style.width="100%"; }
-  else if(q.type==="done"){ count.innerHTML="Enviado"; fill.style.width="100%"; }
-  else { count.innerHTML=`<b>${String(idx+1).padStart(2,"0")}</b> / ${String(total).padStart(2,"0")}`; fill.style.width=((idx)/total*100)+"%"; }
-  $("#backBtn").hidden = (q.type==="intro"||q.type==="done");
+ const list = visible(); let q = list.find(x=>x.id===cur);
+ if(!q){ q=list[0]; cur=q.id; }
+ const st = steps(), idx = st.findIndex(x=>x.id===cur);
+ const total = st.length;
+ // topo
+ const count=$("#count"), fill=$("#barFill");
+ if(q.type==="intro"){ count.textContent=""; fill.style.width="0%"; }
+ else if(q.type==="review"){ count.innerHTML="Revisão"; fill.style.width="100%"; }
+ else if(q.type==="done"){ count.innerHTML="Enviado"; fill.style.width="100%"; }
+ else { count.innerHTML=`<b>${String(idx+1).padStart(2,"0")}</b> / ${String(total).padStart(2,"0")}`; fill.style.width=((idx)/total*100)+"%"; }
+ $("#backBtn").hidden = (q.type==="intro"||q.type==="done");
 
-  const el=$("#q"); el.className="q"; void el.offsetWidth; el.classList.add(dir>0?"enter":"enter-back");
-  el.innerHTML = ({intro:viewIntro,text:viewGroup,textarea:viewGroup,group:viewGroup,choice:viewChoice,multi:viewChoice,cards:viewCards,review:viewReview,done:viewDone})[q.type](q);
-  bind(q);
-  const f = el.querySelector("input,textarea");
-  if(f && matchMedia("(hover:hover)").matches) setTimeout(()=>f.focus({preventScroll:true}),80);
-  else if(q.type!=="intro") el.querySelector("h2")?.setAttribute("tabindex","-1");
-  window.scrollTo({top:0});
+ const el=$("#q"); el.className="q"; void el.offsetWidth; el.classList.add(dir>0?"enter":"enter-back");
+ el.innerHTML = ({intro:viewIntro,text:viewGroup,textarea:viewGroup,group:viewGroup,choice:viewChoice,multi:viewChoice,cards:viewCards,scale:viewScale,colors:viewColors,visual:viewVisual,review:viewReview,done:viewDone})[q.type](q);
+ bind(q);
+ const f = el.querySelector("input,textarea");
+ if(f && q.type!=="colors" && matchMedia("(hover:hover)").matches) setTimeout(()=>f.focus({preventScroll:true}),80);
+ else if(q.type!=="intro") el.querySelector("h2")?.setAttribute("tabindex","-1");
+ window.scrollTo({top:0});
 }
 
 function head(q){
-  return `<span class="sec">${esc(q.sec)}</span><h2 id="qh">${esc(lbl(q))}${q.req?"":(q.type==="textarea"||q.type==="group"?"":"")}</h2>${q.help?`<p class="help">${esc(q.help)}</p>`:""}`;
+ return `<span class="sec">${esc(q.sec)}</span><h2 id="qh">${esc(lbl(q))}</h2>${q.help?`<p class="help">${esc(q.help)}</p>`:""}`;
 }
 function actions(q,label="OK"){
-  const kb = q.type==="textarea"||(q.type==="group"&&false) ? `<span class="hint kb"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> para continuar</span>` : `<span class="hint kb">ou aperte <kbd>Enter ↵</kbd></span>`;
-  const skip = !q.req && (q.type==="textarea"||q.type==="text"||q.type==="multi") && !hasVal(q) ? "Pular" : label;
-  return `<div class="actions"><button class="btn" type="button" data-next>${skip} <span class="arr">→</span></button>${kb}</div>`;
+ const kb = q.type==="textarea" ? `<span class="hint kb"><kbd>Ctrl</kbd> + <kbd>Enter</kbd> para continuar</span>` : `<span class="hint kb">ou aperte <kbd>Enter ↵</kbd></span>`;
+ const skip = !q.req && ["textarea","text","multi","colors","visual"].includes(q.type) && !hasVal(q) ? "Pular" : label;
+ return `<div class="actions"><button class="btn" type="button" data-next>${skip} <span class="arr">→</span></button>${kb}</div>`;
 }
-function hasVal(q){ const v=A[q.id]; return Array.isArray(v)?v.length>0:!!String(v||"").trim(); }
+function hasVal(q){
+ const v=A[q.id];
+ if(q.type==="colors") return (v||[]).length>0 || !!String(A[q.id+"_txt"]||"").trim();
+ if(q.type==="scale") return !!v && Object.keys(v).length>0;
+ return Array.isArray(v)?v.length>0:!!String(v||"").trim();
+}
 
 function viewIntro(){
-  const d = loadDraft();
-  return `<span class="sec">Briefing de entrada · Curiosa House</span>
-  <h1>Antes da gente conversar, vamos entender o seu <em>desafio</em>.</h1>
-  <p class="lead">É bem rapidinho e deixa a nossa conversa mais produtiva. Com as suas respostas, a gente chega na reunião já sabendo onde ajudar, e o tempo juntos vira estratégia em vez de apresentação.</p>
-  <div class="intro-meta">
-    <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>Uns 6 minutos</span>
-    <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Revisa antes de enviar</span>
-    <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>Só a Curiosa lê</span>
-  </div>
-  <div class="actions"><button class="btn" type="button" data-start>${d?"Começar de novo":"Começar o briefing"} <span class="arr">→</span></button><span class="hint kb">ou aperte <kbd>Enter ↵</kbd></span></div>
-  ${d?`<div class="resume">Você já começou este briefing. <button class="linkbtn" type="button" data-resume>Continuar de onde parei</button></div>`:""}
-  ${LIVE?"":`<p class="demo">Prévia em modo demonstração: dá para percorrer tudo, mas as respostas não são enviadas.</p>`}`;
+ const d = loadDraft();
+ return `<span class="sec">Briefing de entrada · Curiosa House</span>
+ <h1>Antes da gente conversar, vamos entender o seu <em>desafio</em>.</h1>
+ <p class="lead">É bem rapidinho e deixa a nossa conversa mais produtiva. Com as suas respostas, a gente chega na reunião já sabendo onde ajudar, e o tempo juntos vira estratégia em vez de apresentação.</p>
+ <div class="intro-meta">
+ <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>Uns 6 minutos</span>
+ <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>Revisa antes de enviar</span>
+ <span class="chip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>Só a Curiosa lê</span>
+ </div>
+ <div class="actions"><button class="btn" type="button" data-start>${d?"Começar de novo":"Começar o briefing"} <span class="arr">→</span></button><span class="hint kb">ou aperte <kbd>Enter ↵</kbd></span></div>
+ ${d?`<div class="resume">Você já começou este briefing. <button class="linkbtn" type="button" data-resume>Continuar de onde parei</button></div>`:""}
+ ${LIVE?"":`<p class="demo">Prévia em modo demonstração: dá para percorrer tudo, mas as respostas não são enviadas.</p>`}`;
 }
 
 function fieldHTML(f,q){
-  const v = A[f.id]??"";
-  const type = f.kind==="email"?"email":f.kind==="tel"?"tel":f.kind==="date"?"date":f.kind==="url"?"url":"text";
-  const im = f.kind==="tel"?' inputmode="tel"':f.kind==="email"?' inputmode="email"':"";
-  const control = q.type==="textarea"
-    ? `<textarea id="f-${f.id}" name="${f.id}" rows="1" placeholder="${esc(f.ph||"Escreva aqui")}" aria-labelledby="qh"${f.req?' aria-required="true"':""}>${esc(v)}</textarea>`
-    : `<input id="f-${f.id}" name="${f.id}" type="${type}"${im} value="${esc(v)}" placeholder="${esc(f.ph||"")}"${f.auto?` autocomplete="${f.auto}"`:""}${f.req?' aria-required="true"':""} ${q.type==="text"?'aria-labelledby="qh"':""}>`;
-  return `<div class="field">${q.type==="group"?`<label for="f-${f.id}">${esc(f.label)}${f.req?"":'<span class="req-tag">opcional</span>'}</label>`:""}
-    <div class="inp-wrap" data-wrap="${f.id}">${f.pre?`<span class="pre">${f.pre}</span>`:""}${control}</div>
-    <p class="err" id="e-${f.id}" role="alert"></p></div>`;
+ const v = A[f.id]??"";
+ const type = f.kind==="email"?"email":f.kind==="tel"?"tel":f.kind==="date"?"date":f.kind==="url"?"url":"text";
+ const im = f.kind==="tel"?' inputmode="tel"':f.kind==="email"?' inputmode="email"':"";
+ const control = q.type==="textarea"
+ ? `<textarea id="f-${f.id}" name="${f.id}" rows="1" placeholder="${esc(f.ph||"Escreva aqui")}" aria-labelledby="qh"${f.req?' aria-required="true"':""}>${esc(v)}</textarea>`
+ : `<input id="f-${f.id}" name="${f.id}" type="${type}"${im} value="${esc(v)}" placeholder="${esc(f.ph||"")}"${f.auto?` autocomplete="${f.auto}"`:""}${f.req?' aria-required="true"':""} ${q.type==="text"?'aria-labelledby="qh"':""}>`;
+ return `<div class="field">${q.type==="group"?`<label for="f-${f.id}">${esc(f.label)}${f.req?"":'<span class="req-tag">opcional</span>'}</label>`:""}
+ <div class="inp-wrap" data-wrap="${f.id}">${f.pre?`<span class="pre">${f.pre}</span>`:""}${control}</div>
+ <p class="err" id="e-${f.id}" role="alert"></p></div>`;
 }
 function viewGroup(q){
-  const fields = q.type==="group" ? q.fields : [{id:q.id, ph:q.ph, req:q.req, auto:q.auto, kind:q.kind}];
-  return head(q)+`<div class="fields">${fields.map(f=>fieldHTML(f,q)).join("")}</div>`+actions(q);
+ const fields = q.type==="group" ? q.fields : [{id:q.id, ph:q.ph, req:q.req, auto:q.auto, kind:q.kind}];
+ return head(q)+`<div class="fields">${fields.map(f=>fieldHTML(f,q)).join("")}</div>`+actions(q);
 }
 function viewChoice(q){
-  const multi = q.type==="multi", val = A[q.id];
-  const sel = o => multi ? (val||[]).includes(o) : val===o;
-  const otherOn = q.other && sel(OUTRO);
-  return head(q)+`<div class="opts" role="${multi?"group":"radiogroup"}" aria-labelledby="qh">${q.options.map((o,i)=>
-    `<button class="opt" type="button" role="${multi?"checkbox":"radio"}" aria-checked="${sel(o)}" data-opt="${esc(o)}"><span class="k" aria-hidden="true">${letter(i)}</span><span class="t">${esc(o)}</span>${ICON_CHECK}</button>`).join("")}</div>
-  ${q.other?`<div class="other" ${otherOn?"":"hidden"} id="otherBox"><div class="fields" style="margin-top:14px"><div class="field"><div class="inp-wrap" data-wrap="${q.id}_outro"><input id="f-${q.id}_outro" type="text" placeholder="Qual?" value="${esc(A[q.id+"_outro"]||"")}" aria-label="Descreva a opção Outro"></div><p class="err" id="e-${q.id}_outro" role="alert"></p></div></div></div>`:""}
-  <p class="err" id="e-${q.id}" role="alert"></p>`+
-  ((multi||q.other) ? actions(q) : `<div class="actions"><span class="hint kb">Aperte a letra ou clique na opção</span></div>`);
+ const multi = q.type==="multi", val = A[q.id];
+ const sel = o => multi ? (val||[]).includes(o) : val===o;
+ const otherOn = q.other && sel(OUTRO);
+ return head(q)+`<div class="opts" role="${multi?"group":"radiogroup"}" aria-labelledby="qh">${q.options.map((o,i)=>
+ `<button class="opt" type="button" role="${multi?"checkbox":"radio"}" aria-checked="${sel(o)}" data-opt="${esc(o)}"><span class="k" aria-hidden="true">${letter(i)}</span><span class="t">${esc(o)}</span>${ICON_CHECK}</button>`).join("")}</div>
+ ${q.other?`<div class="other" ${otherOn?"":"hidden"} id="otherBox"><div class="fields" style="margin-top:14px"><div class="field"><div class="inp-wrap" data-wrap="${q.id}_outro"><input id="f-${q.id}_outro" type="text" placeholder="Qual?" value="${esc(A[q.id+"_outro"]||"")}" aria-label="Descreva a opção Outro"></div><p class="err" id="e-${q.id}_outro" role="alert"></p></div></div></div>`:""}
+ <p class="err" id="e-${q.id}" role="alert"></p>`+
+ ((multi||q.other) ? actions(q) : `<div class="actions"><span class="hint kb">Aperte a letra ou clique na opção</span></div>`);
 }
 function viewCards(q){
-  return head(q)+`<div class="cards" role="radiogroup" aria-labelledby="qh">${q.options.map((o,i)=>
-    `<button class="card${o.wide?" wide":""}" type="button" role="radio" aria-checked="${A[q.id]===o.v}" data-card="${o.v}"><span class="ck">${letter(i)} · ${esc(o.k)}</span><span class="ct">${esc(o.t)}</span><span class="cd">${esc(o.d)}</span></button>`).join("")}</div>
-  <p class="err" id="e-${q.id}" role="alert"></p>`;
+ return head(q)+`<div class="cards" role="radiogroup" aria-labelledby="qh">${q.options.map((o,i)=>
+ `<button class="card${o.wide?" wide":""}" type="button" role="radio" aria-checked="${A[q.id]===o.v}" data-card="${o.v}"><span class="ck">${letter(i)} · ${esc(o.k)}</span><span class="ct">${esc(o.t)}</span><span class="cd">${esc(o.d)}</span></button>`).join("")}</div>
+ <p class="err" id="e-${q.id}" role="alert"></p>`;
+}
+
+/* escalas: uma linha por par de palavras, 5 pontos */
+function scaleWord(it,n){
+ if(n===3) return "Equilíbrio entre "+it.l.toLowerCase()+" e "+it.r.toLowerCase();
+ return (n===1||n===5?"Bem ":"Mais ")+(n<3?it.l:it.r).toLowerCase();
+}
+function viewScale(q){
+ const v = A[q.id]||{};
+ return head(q)+`<div class="scales">${q.items.map(it=>`<div class="sc-row" role="radiogroup" aria-label="${esc(it.l)} ou ${esc(it.r)}">
+ <div class="sc-ends" aria-hidden="true"><span>${esc(it.l)}</span><span>${esc(it.r)}</span></div>
+ <div class="sc-pts">${[1,2,3,4,5].map(n=>`<button class="sc-pt" type="button" role="radio" aria-checked="${v[it.id]===n}" data-sc="${it.id}" data-n="${n}" aria-label="${esc(scaleWord(it,n))}">${n}</button>`).join("")}</div>
+ </div>`).join("")}</div>
+ <p class="err" id="e-${q.id}" role="alert"></p>`+actions(q);
+}
+
+/* paleta: várias cores + campo livre para tom específico */
+function viewColors(q){
+ const v = A[q.id]||[];
+ return head(q)+`<div class="swatches" role="group" aria-labelledby="qh">${CORES.map(c=>
+ `<button class="sw" type="button" role="checkbox" aria-checked="${v.includes(c.n)}" data-sw="${esc(c.n)}"><i style="background:${c.c}"></i>${esc(c.n)}</button>`).join("")}
+ ${q.none?`<button class="sw none" type="button" role="checkbox" aria-checked="${v.includes(q.none)}" data-sw="${esc(q.none)}">${esc(q.none)}</button>`:""}</div>
+ <div class="fields" style="margin-top:24px"><div class="field"><label for="f-${q.id}_txt">Tom específico ou observação<span class="req-tag">opcional</span></label>
+ <div class="inp-wrap" data-wrap="${q.id}_txt"><input id="f-${q.id}_txt" type="text" placeholder="${esc(q.ph||"Ex.: verde-musgo, azul do mar, #2f5bea")}" value="${esc(A[q.id+"_txt"]||"")}"></div></div></div>
+ <p class="err" id="e-${q.id}" role="alert"></p>`+actions(q);
+}
+
+/* cards visuais com prévia (tipo de logo, estilo, letra) */
+function viewVisual(q){
+ const v = A[q.id]||[];
+ return head(q)+`<div class="vcards" role="group" aria-labelledby="qh">${q.options.map((o,i)=>
+ `<button class="vcard${o.v===q.none?" none":""}" type="button" role="checkbox" aria-checked="${v.includes(o.v)}" data-vc="${esc(o.v)}">
+ <span class="art" aria-hidden="true"${o.bg?` style="background:${o.bg}"`:""}>${o.art}</span>
+ <span class="vt">${letter(i)} · ${esc(o.v)}</span>${o.d?`<span class="vd">${esc(o.d)}</span>`:""}</button>`).join("")}</div>
+ <p class="err" id="e-${q.id}" role="alert"></p>`+actions(q);
 }
 
 function answerText(q){
-  if(q.type==="group") return null;
-  if(q.type==="cards") return INTEREST_NAME[A[q.id]]||"";
-  let v = A[q.id];
-  if(Array.isArray(v)) v = v.map(x=>x===OUTRO&&A[q.id+"_outro"]?`Outro: ${A[q.id+"_outro"]}`:x).join(", ");
-  else if(v===OUTRO && A[q.id+"_outro"]) v = `Outro: ${A[q.id+"_outro"]}`;
-  return v||"";
+ if(q.type==="group") return null;
+ if(q.type==="cards") return INTEREST_NAME[A[q.id]]||"";
+ if(q.type==="scale"){ const v=A[q.id]||{}; return q.items.filter(it=>v[it.id]).map(it=>`${it.l} ↔ ${it.r}: ${v[it.id]}/5 (${scaleWord(it,v[it.id]).toLowerCase()})`).join("\n"); }
+ if(q.type==="colors"){ const v=A[q.id]||[], parts=[]; if(v.length) parts.push(v.join(", ")); const t=String(A[q.id+"_txt"]||"").trim(); if(t) parts.push(t); return parts.join(". "); }
+ let v = A[q.id];
+ if(Array.isArray(v)) v = v.map(x=>x===OUTRO&&A[q.id+"_outro"]?`Outro: ${A[q.id+"_outro"]}`:x).join(", ");
+ else if(v===OUTRO && A[q.id+"_outro"]) v = `Outro: ${A[q.id+"_outro"]}`;
+ return v||"";
 }
 function fmtDate(s){ if(!/^\d{4}-\d{2}-\d{2}$/.test(s||"")) return s||""; const [y,m,d]=s.split("-"); return `${d}/${m}/${y}`; }
 function collect(){
-  const rows=[];
-  steps().forEach(q=>{
-    if(q.type==="group") q.fields.forEach(f=>{ let v=A[f.id]||""; if(f.kind==="date") v=fmtDate(v); if(f.pre&&v) v=f.pre+v.replace(/^@/,""); rows.push({sec:q.sec,id:f.id,q:f.label,a:v,step:q.id}); });
-    else rows.push({sec:q.sec,id:q.id,q:lbl(q),a:answerText(q),step:q.id});
-  });
-  return rows;
+ const rows=[];
+ steps().forEach(q=>{
+ if(q.type==="group") q.fields.forEach(f=>{ let v=A[f.id]||""; if(f.kind==="date") v=fmtDate(v); if(f.pre&&v) v=f.pre+v.replace(/^@/,""); rows.push({sec:q.sec,id:f.id,q:f.label,a:v,step:q.id}); });
+ else rows.push({sec:q.sec,id:q.id,q:lbl(q),a:answerText(q),step:q.id});
+ });
+ return rows;
 }
 function viewReview(){
-  const rows=collect(), secs=[...new Set(rows.map(r=>r.sec))];
-  return `<span class="sec">Quase lá</span><h2 id="qh">Dá uma última olhada, ${esc(first(A.nome))}.</h2><p class="help">Se algo mudou, edite antes de enviar.</p>
-  <div class="review">${secs.map(s=>`<div class="rv-sec"><h3>${esc(s)}</h3>${rows.filter(r=>r.sec===s).map(r=>
-    `<div class="rv-row"><span class="rv-q">${esc(r.q)}</span><span class="rv-a${r.a?"":" empty"}">${esc(r.a||"Sem resposta")}</span><button class="rv-edit" type="button" data-edit="${r.step}" aria-label="Editar: ${esc(r.q)}">Editar</button></div>`).join("")}</div>`).join("")}</div>
-  <div class="actions"><button class="btn" type="button" data-send>Enviar briefing <span class="arr">→</span></button></div>
-  <p class="status" id="sendStatus" role="status" aria-live="polite"></p>`;
+ const rows=collect(), secs=[...new Set(rows.map(r=>r.sec))];
+ return `<span class="sec">Quase lá</span><h2 id="qh">Dá uma última olhada, ${esc(first(A.nome))}.</h2><p class="help">Se algo mudou, edite antes de enviar.</p>
+ <div class="review">${secs.map(s=>`<div class="rv-sec"><h3>${esc(s)}</h3>${rows.filter(r=>r.sec===s).map(r=>
+ `<div class="rv-row"><span class="rv-q">${esc(r.q)}</span><span class="rv-a${r.a?"":" empty"}">${esc(r.a||"Sem resposta")}</span><button class="rv-edit" type="button" data-edit="${r.step}" aria-label="Editar: ${esc(r.q)}">Editar</button></div>`).join("")}</div>`).join("")}</div>
+ <div class="actions"><button class="btn" type="button" data-send>Enviar briefing <span class="arr">→</span></button></div>
+ <p class="status" id="sendStatus" role="status" aria-live="polite"></p>`;
 }
 function viewDone(){
-  return `<div class="done-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 22l8 8 15-17"/></svg></div>
-  <span class="sec">Briefing recebido</span>
-  <h1>Briefing na <em>mesa</em>, ${esc(first(A.nome))}.</h1>
-  <p class="lead">A Jami lê tudo com calma antes de te chamar. Em até 1 dia útil você recebe uma mensagem para marcar a conversa. Uma cópia das respostas foi para ${esc(A.email||"o seu e-mail")}.</p>
-  ${LIVE?"":`<p class="demo">Modo demonstração: nada foi enviado. Com a URL do Apps Script configurada, este passo grava na planilha e dispara os e-mails.</p>`}
-  <ul class="contacts">
-    <li><div><span class="k">Se for urgente, WhatsApp</span><span class="v">${WHATS_TXT}</span></div><a class="mini" href="https://wa.me/${WHATS}" target="_blank" rel="noopener">Abrir ↗</a></li>
-    <li><div><span class="k">Instagram</span><span class="v">@curiosahouse</span></div><a class="mini" href="https://www.instagram.com/curiosahouse/" target="_blank" rel="noopener">Seguir ↗</a></li>
-  </ul>`;
+ return `<div class="done-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 22l8 8 15-17"/></svg></div>
+ <span class="sec">Briefing recebido</span>
+ <h1>Briefing na <em>mesa</em>, ${esc(first(A.nome))}.</h1>
+ <p class="lead">A Jami lê tudo com calma antes de te chamar. Em até 1 dia útil você recebe uma mensagem para marcar a conversa. Uma cópia das respostas foi para ${esc(A.email||"o seu e-mail")}.</p>
+ ${LIVE?"":`<p class="demo">Modo demonstração: nada foi enviado. Com a URL do Apps Script configurada, este passo grava na planilha e dispara os e-mails.</p>`}
+ <ul class="contacts">
+ <li><div><span class="k">Se for urgente, WhatsApp</span><span class="v">${WHATS_TXT}</span></div><a class="mini" href="https://wa.me/${WHATS}" target="_blank" rel="noopener">Abrir ↗</a></li>
+ <li><div><span class="k">Instagram</span><span class="v">@curiosahouse</span></div><a class="mini" href="https://www.instagram.com/curiosahouse/" target="_blank" rel="noopener">Seguir ↗</a></li>
+ </ul>`;
 }
 
 /* ===================== INTERAÇÃO ===================== */
 function bind(q){
-  const el=$("#q");
-  el.querySelector("[data-start]")?.addEventListener("click",()=>{ A={}; clearDraft(); go(1); });
-  el.querySelector("[data-resume]")?.addEventListener("click",()=>{ const d=loadDraft(); A=d.A; cur=visible().some(x=>x.id===d.cur)?d.cur:"nome"; if(cur==="intro"||cur==="done") cur="nome"; dir=1; render(); });
-  el.querySelector("[data-next]")?.addEventListener("click",()=>next());
-  el.querySelector("[data-send]")?.addEventListener("click",send);
-  el.querySelectorAll("[data-edit]").forEach(b=>b.addEventListener("click",()=>{ hist.push("review"); editReturn=true; cur=b.dataset.edit; dir=-1; render(); }));
+ const el=$("#q");
+ el.querySelector("[data-start]")?.addEventListener("click",()=>{ A={}; clearDraft(); go(1); });
+ el.querySelector("[data-resume]")?.addEventListener("click",()=>{ const d=loadDraft(); A=d.A; cur=visible().some(x=>x.id===d.cur)?d.cur:"nome"; if(cur==="intro"||cur==="done") cur="nome"; dir=1; render(); });
+ el.querySelector("[data-next]")?.addEventListener("click",()=>next());
+ el.querySelector("[data-send]")?.addEventListener("click",send);
+ el.querySelectorAll("[data-edit]").forEach(b=>b.addEventListener("click",()=>{ hist.push("review"); editReturn=true; cur=b.dataset.edit; dir=-1; render(); }));
 
-  el.querySelectorAll("input,textarea").forEach(inp=>{
-    const id=inp.id.slice(2);
-    inp.addEventListener("input",()=>{
-      if(inp.type==="tel") maskTel(inp);
-      if(id==="instagram") inp.value=inp.value.replace(/^@+/,"").replace(/\s/g,"");
-      A[id]=inp.value; clearErr(id); save();
-      if(inp.tagName==="TEXTAREA") grow(inp);
-      const nb=el.querySelector("[data-next]"); if(nb && !q.req && q.type!=="group") nb.firstChild.textContent = (hasVal(q)?"OK":"Pular")+" ";
-    });
-    if(inp.tagName==="TEXTAREA") grow(inp);
-  });
-  el.querySelectorAll("[data-opt]").forEach(b=>b.addEventListener("click",()=>pick(q,b.dataset.opt,b)));
-  el.querySelectorAll("[data-card]").forEach(b=>b.addEventListener("click",()=>{
-    A[q.id]=b.dataset.card; save();
-    el.querySelectorAll("[data-card]").forEach(c=>c.setAttribute("aria-checked",c===b));
-    setTimeout(()=>next(),280);
-  }));
+ el.querySelectorAll("input,textarea").forEach(inp=>{
+ const id=inp.id.slice(2);
+ inp.addEventListener("input",()=>{
+ if(inp.type==="tel") maskTel(inp);
+ if(id==="instagram") inp.value=inp.value.replace(/^@+/,"").replace(/\s/g,"");
+ A[id]=inp.value; clearErr(id); clearErr(q.id); save();
+ if(inp.tagName==="TEXTAREA") grow(inp);
+ const nb=el.querySelector("[data-next]"); if(nb && !q.req && q.type!=="group") nb.firstChild.textContent = (hasVal(q)?"OK":"Pular")+" ";
+ });
+ if(inp.tagName==="TEXTAREA") grow(inp);
+ });
+ el.querySelectorAll("[data-opt]").forEach(b=>b.addEventListener("click",()=>pick(q,b.dataset.opt,b)));
+ el.querySelectorAll("[data-card]").forEach(b=>b.addEventListener("click",()=>{
+ A[q.id]=b.dataset.card; save();
+ el.querySelectorAll("[data-card]").forEach(c=>c.setAttribute("aria-checked",c===b));
+ setTimeout(()=>next(),280);
+ }));
+ el.querySelectorAll("[data-sc]").forEach(b=>b.addEventListener("click",()=>{
+ const v={...(A[q.id]||{})}; v[b.dataset.sc]=+b.dataset.n; A[q.id]=v; clearErr(q.id); save();
+ el.querySelectorAll(`[data-sc="${b.dataset.sc}"]`).forEach(x=>x.setAttribute("aria-checked",x===b));
+ }));
+ el.querySelectorAll("[data-sw]").forEach(b=>b.addEventListener("click",()=>toggleMulti(q,b.dataset.sw,"[data-sw]","sw")));
+ el.querySelectorAll("[data-vc]").forEach(b=>b.addEventListener("click",()=>toggleMulti(q,b.dataset.vc,"[data-vc]","vc")));
+}
+function toggleMulti(q,o,sel,key){
+ const el=$("#q"); let v=[...(A[q.id]||[])];
+ if(v.includes(o)) v=v.filter(x=>x!==o);
+ else if(q.none===o) v=[o];
+ else {
+ v=v.filter(x=>x!==q.none);
+ if(q.max && v.length>=q.max){ toast(`Escolha até ${q.max}. Desmarque uma para trocar.`); return; }
+ v.push(o);
+ }
+ A[q.id]=v; clearErr(q.id); save();
+ el.querySelectorAll(sel).forEach(b=>b.setAttribute("aria-checked",v.includes(b.dataset[key])));
+ const nb=el.querySelector("[data-next]"); if(nb && !q.req) nb.firstChild.textContent=(hasVal(q)?"OK":"Pular")+" ";
 }
 function grow(t){ t.style.height="auto"; t.style.height=Math.min(t.scrollHeight,320)+"px"; t.style.overflow=t.scrollHeight>320?"auto":"hidden"; }
 function maskTel(i){ let d=i.value.replace(/\D/g,"").slice(0,11);
-  i.value = d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d; }
+ i.value = d.length>6?`(${d.slice(0,2)}) ${d.slice(2,d.length-4)}-${d.slice(-4)}`:d.length>2?`(${d.slice(0,2)}) ${d.slice(2)}`:d; }
 
 function pick(q,o,btn){
-  const el=$("#q");
-  if(q.type==="multi"){
-    let v=[...(A[q.id]||[])];
-    if(v.includes(o)) v=v.filter(x=>x!==o);
-    else { if(q.none===o) v=[o]; else { v=v.filter(x=>x!==q.none); v.push(o); } }
-    A[q.id]=v;
-    el.querySelectorAll("[data-opt]").forEach(b=>b.setAttribute("aria-checked",v.includes(b.dataset.opt)));
-    const nb=el.querySelector("[data-next]"); if(nb && !q.req) nb.firstChild.textContent=(v.length?"OK":"Pular")+" ";
-  } else {
-    A[q.id]=o;
-    el.querySelectorAll("[data-opt]").forEach(b=>b.setAttribute("aria-checked",b.dataset.opt===o));
-  }
-  clearErr(q.id); save();
-  btn.classList.remove("flash"); void btn.offsetWidth; btn.classList.add("flash");
-  const box=$("#otherBox");
-  if(box){ const on = q.type==="multi"?(A[q.id]||[]).includes(OUTRO):A[q.id]===OUTRO; box.hidden=!on; if(on){ setTimeout(()=>$("#f-"+q.id+"_outro")?.focus(),60); return; } }
-  if(q.type==="choice") setTimeout(()=>next(),300);
+ const el=$("#q");
+ if(q.type==="multi"){
+ let v=[...(A[q.id]||[])];
+ if(v.includes(o)) v=v.filter(x=>x!==o);
+ else { if(q.none===o) v=[o]; else { v=v.filter(x=>x!==q.none); v.push(o); } }
+ A[q.id]=v;
+ el.querySelectorAll("[data-opt]").forEach(b=>b.setAttribute("aria-checked",v.includes(b.dataset.opt)));
+ const nb=el.querySelector("[data-next]"); if(nb && !q.req) nb.firstChild.textContent=(v.length?"OK":"Pular")+" ";
+ } else {
+ A[q.id]=o;
+ el.querySelectorAll("[data-opt]").forEach(b=>b.setAttribute("aria-checked",b.dataset.opt===o));
+ }
+ clearErr(q.id); save();
+ btn.classList.remove("flash"); void btn.offsetWidth; btn.classList.add("flash");
+ const box=$("#otherBox");
+ if(box){ const on = q.type==="multi"?(A[q.id]||[]).includes(OUTRO):A[q.id]===OUTRO; box.hidden=!on; if(on){ setTimeout(()=>$("#f-"+q.id+"_outro")?.focus(),60); return; } }
+ if(q.type==="choice") setTimeout(()=>next(),300);
 }
 
 function setErr(id,msg){ const e=$("#e-"+id); if(e) e.textContent=msg; $(`[data-wrap="${id}"]`)?.classList.add("bad"); }
 function clearErr(id){ const e=$("#e-"+id); if(e) e.textContent=""; $(`[data-wrap="${id}"]`)?.classList.remove("bad"); }
 
 function validate(q){
-  let ok=true, firstBad=null;
-  const need=(id,msg)=>{ ok=false; setErr(id,msg); firstBad=firstBad||id; };
-  if(q.type==="group"||q.type==="text"||q.type==="textarea"){
-    const fields=q.type==="group"?q.fields:[{id:q.id,req:q.req,kind:q.kind}];
-    fields.forEach(f=>{
-      const v=String(A[f.id]||"").trim();
-      if(f.req && !v) return need(f.id, f.kind==="date"?"Escolha a data de início.":"Esse campo ajuda muito a gente. Preencha para seguir.");
-      if(v && f.kind==="email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return need(f.id,"Esse e-mail parece incompleto. Confira se tem @ e domínio, como voce@empresa.com.");
-      if(v && f.kind==="tel" && v.replace(/\D/g,"").length<10) return need(f.id,"Coloque o número com DDD, como (19) 90000-0000.");
-    });
-  } else if(q.type==="choice"||q.type==="multi"||q.type==="cards"){
-    const v=A[q.id];
-    if(q.req && (!v || (Array.isArray(v)&&!v.length))) need(q.id, q.type==="multi"?"Marque pelo menos uma opção.":"Escolha uma opção para seguir.");
-    const otherOn = q.other && (Array.isArray(v)?v.includes(OUTRO):v===OUTRO);
-    if(ok && otherOn && !String(A[q.id+"_outro"]||"").trim()) need(q.id+"_outro","Conta rapidinho qual é.");
-  }
-  if(firstBad) $("#f-"+firstBad)?.focus();
-  return ok;
+ let ok=true, firstBad=null;
+ const need=(id,msg)=>{ ok=false; setErr(id,msg); firstBad=firstBad||id; };
+ if(q.type==="group"||q.type==="text"||q.type==="textarea"){
+ const fields=q.type==="group"?q.fields:[{id:q.id,req:q.req,kind:q.kind}];
+ fields.forEach(f=>{
+ const v=String(A[f.id]||"").trim();
+ if(f.req && !v) return need(f.id, f.kind==="date"?"Escolha a data de início.":"Esse campo ajuda muito a gente. Preencha para seguir.");
+ if(v && f.kind==="email" && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return need(f.id,"Esse e-mail parece incompleto. Confira se tem @ e domínio, como voce@empresa.com.");
+ if(v && f.kind==="tel" && v.replace(/\D/g,"").length<10) return need(f.id,"Coloque o número com DDD, como (19) 90000-0000.");
+ });
+ } else if(q.type==="choice"||q.type==="multi"||q.type==="cards"){
+ const v=A[q.id];
+ if(q.req && (!v || (Array.isArray(v)&&!v.length))) need(q.id, q.type==="multi"?"Marque pelo menos uma opção.":"Escolha uma opção para seguir.");
+ const otherOn = q.other && (Array.isArray(v)?v.includes(OUTRO):v===OUTRO);
+ if(ok && otherOn && !String(A[q.id+"_outro"]||"").trim()) need(q.id+"_outro","Conta rapidinho qual é.");
+ } else if(q.type==="scale"){
+ const v=A[q.id]||{};
+ if(q.req && q.items.some(it=>!v[it.id])) need(q.id,"Marque um ponto em cada linha. Na dúvida, fique no 3.");
+ } else if(q.type==="colors"||q.type==="visual"){
+ if(q.req && !hasVal(q)) need(q.id, q.type==="colors"?"Escolha pelo menos uma cor ou escreva no campo.":"Escolha pelo menos uma opção.");
+ }
+ if(firstBad) $("#f-"+firstBad)?.focus();
+ return ok;
 }
 
 let editReturn=false;
 function go(d){
-  const list=visible(), i=list.findIndex(x=>x.id===cur);
-  const n=list[i+d]; if(!n) return;
-  if(d>0) hist.push(cur);
-  cur=n.id; dir=d; save(); render();
+ const list=visible(), i=list.findIndex(x=>x.id===cur);
+ const n=list[i+d]; if(!n) return;
+ if(d>0) hist.push(cur);
+ cur=n.id; dir=d; save(); render();
 }
 function next(){
-  const q=visible().find(x=>x.id===cur);
-  if(!validate(q)) return;
-  if(editReturn){
-    // volta para a revisão, a não ser que a edição tenha aberto perguntas novas ainda sem resposta
-    const pending = steps().find(s=>s.req && !answered(s));
-    if(!pending){ editReturn=false; cur="review"; dir=1; save(); render(); return; }
-    cur=pending.id; dir=1; save(); render(); return;
-  }
-  go(1);
+ const q=visible().find(x=>x.id===cur);
+ if(!validate(q)) return;
+ if(editReturn){
+ // volta para a revisão, a não ser que a edição tenha aberto perguntas novas ainda sem resposta
+ const pending = steps().find(s=>s.req && !answered(s));
+ if(!pending){ editReturn=false; cur="review"; dir=1; save(); render(); return; }
+ cur=pending.id; dir=1; save(); render(); return;
+ }
+ go(1);
 }
 function answered(s){
-  if(s.type==="group") return s.fields.every(f=>!f.req||String(A[f.id]||"").trim());
-  const v=A[s.id]; return Array.isArray(v)?v.length>0:!!String(v||"").trim();
+ if(s.type==="group") return s.fields.every(f=>!f.req||String(A[f.id]||"").trim());
+ if(s.type==="scale"){ const v=A[s.id]||{}; return s.items.every(it=>v[it.id]); }
+ if(s.type==="colors") return hasVal(s);
+ const v=A[s.id]; return Array.isArray(v)?v.length>0:!!String(v||"").trim();
 }
 function back(){
-  if(editReturn){ editReturn=false; cur="review"; dir=-1; render(); return; }
-  const list=visible(), i=list.findIndex(x=>x.id===cur);
-  if(i>0){ cur=list[i-1].id; dir=-1; save(); render(); }
+ if(editReturn){ editReturn=false; cur="review"; dir=-1; render(); return; }
+ const list=visible(), i=list.findIndex(x=>x.id===cur);
+ if(i>0){ cur=list[i-1].id; dir=-1; save(); render(); }
 }
 $("#backBtn").addEventListener("click",back);
 
 document.addEventListener("keydown",e=>{
-  const q=visible().find(x=>x.id===cur); if(!q) return;
-  const tag=(e.target.tagName||"").toLowerCase();
-  if(e.key==="Enter"){
-    if(tag==="textarea"){ if(e.ctrlKey||e.metaKey){ e.preventDefault(); next(); } return; }
-    if(tag==="button") return;
-    if(q.type==="intro"){ e.preventDefault(); $("[data-start]")?.click(); return; }
-    if(q.type==="review"||q.type==="done") return;
-    e.preventDefault(); next(); return;
-  }
-  if(tag==="input"||tag==="textarea"||e.ctrlKey||e.metaKey||e.altKey) return;
-  if(/^[a-z]$/i.test(e.key)){
-    const i=e.key.toUpperCase().charCodeAt(0)-65;
-    if(q.type==="cards"&&q.options[i]) $(`[data-card="${q.options[i].v}"]`)?.click();
-    else if((q.type==="choice"||q.type==="multi")&&q.options[i]) $(`[data-opt="${CSS.escape(q.options[i])}"]`)?.click();
-  }
+ const q=visible().find(x=>x.id===cur); if(!q) return;
+ const tag=(e.target.tagName||"").toLowerCase();
+ if(e.key==="Enter"){
+ if(tag==="textarea"){ if(e.ctrlKey||e.metaKey){ e.preventDefault(); next(); } return; }
+ if(tag==="button") return;
+ if(q.type==="intro"){ e.preventDefault(); $("[data-start]")?.click(); return; }
+ if(q.type==="review"||q.type==="done") return;
+ e.preventDefault(); next(); return;
+ }
+ if(tag==="input"||tag==="textarea"||e.ctrlKey||e.metaKey||e.altKey) return;
+ if(/^[a-z]$/i.test(e.key)){
+ const i=e.key.toUpperCase().charCodeAt(0)-65;
+ if(q.type==="cards"&&q.options[i]) $(`[data-card="${q.options[i].v}"]`)?.click();
+ else if(q.type==="visual"&&q.options[i]) $(`[data-vc="${CSS.escape(q.options[i].v)}"]`)?.click();
+ else if((q.type==="choice"||q.type==="multi")&&q.options[i]) $(`[data-opt="${CSS.escape(q.options[i])}"]`)?.click();
+ }
 });
 
 /* ===================== ENVIO ===================== */
+function camposIdv(){
+ if(A.interesse!=="idv") return {};
+ const T = id => answerText(Q.find(x=>x.id===id)) || "";
+ const out = {
+ i_palavras:[A.i_p1,A.i_p2,A.i_p3].map(s=>String(s||"").trim()).filter(Boolean).join(", "),
+ i_atual: isIdvExistente(A) ? (A.i_atual||"") : "",
+ i_atual_gosta: isIdvExistente(A) ? (A.i_atual_gosta||"") : "",
+ i_atual_nao: isIdvExistente(A) ? (A.i_atual_nao||"") : ""
+ };
+ ["i_nome","i_slogan","i_tipo","i_faz","i_fase","i_motivo","i_publico","i_onde","i_conc","i_dif","i_escalas","i_pessoa","i_sentir",
+ "i_nao","i_cliches","i_proibido","i_tipologo","i_estilo","i_fonte","i_cores","i_cores_nao","i_cor_obrig","i_ideia",
+ "i_refs","i_refs_nao","i_moodboard","i_entregas"].forEach(id=>out[id]=T(id));
+ return out;
+}
 async function send(){
-  const btn=$("[data-send]"), st=$("#sendStatus");
-  const missing = steps().find(s=>s.req && !answered(s));
-  if(missing){ st.textContent="Faltou uma resposta obrigatória. Vou te levar até ela."; setTimeout(()=>{ editReturn=true; cur=missing.id; dir=-1; render(); },900); return; }
-  const rows=collect();
-  const campos = {
-    nome:A.nome, email:A.email, whatsapp:A.whatsapp, empresa:A.empresa, cargo:A.cargo||"", segmento:A.segmento||"",
-    instagram:A.instagram?"@"+A.instagram:"", site:A.site||"", outros_perfis:A.outros_perfis||"",
-    origem:answerText(Q.find(x=>x.id==="origem")), interesse:A.interesse, interesse_nome:INTEREST_NAME[A.interesse]||"",
-    prazo:A.f_prazo, investimento:A.f_invest, decisor:A.f_decisor, sucesso:A.f_sucesso||"",
-    ev_nome:A.ev_nome||"", ev_data:A.ev_data||"", ev_local:A.ev_local||"", ev_tipo:A.ev_tipo||"", ev_qtd:A.ev_qtd||"", ev_edicao:A.ev_edicao||"", ev_fases:(A.ev_fases||[]).join(", "), ev_pronto:(A.ev_pronto||[]).join(", "),
-    m_medicao:A.m_medicao||"", m_dor:A.m_dor||"", m_quem:A.m_quem||"", m_momento:A.m_momento||"",
-    c_objetivo:A.c_objetivo||"", c_ideia:A.c_ideia||"", c_periodo:A.c_periodo||"",
-    g_estagio:A.g_estagio||"", g_data:A.g_data||"", g_mercado:A.g_mercado||"", g_tem:(A.g_tem||[]).join(", ")
-  };
-  const p=new URLSearchParams(location.search), utm={};
-  ["utm_source","utm_medium","utm_campaign","utm_content"].forEach(k=>utm[k]=p.get(k)||"");
-  const payload={campos, respostas:rows.map(({sec,q,a})=>({sec,q,a})), utm, pagina:location.href.split("#")[0], enviado_em:new Date().toISOString()};
+ const btn=$("[data-send]"), st=$("#sendStatus");
+ const missing = steps().find(s=>s.req && !answered(s));
+ if(missing){ st.textContent="Faltou uma resposta obrigatória. Vou te levar até ela."; setTimeout(()=>{ editReturn=true; cur=missing.id; dir=-1; render(); },900); return; }
+ const rows=collect();
+ const campos = {
+ nome:A.nome, email:A.email, whatsapp:A.whatsapp, empresa:A.empresa, cargo:A.cargo||"", segmento:A.segmento||"",
+ instagram:A.instagram?"@"+A.instagram:"", site:A.site||"", outros_perfis:A.outros_perfis||"",
+ origem:answerText(Q.find(x=>x.id==="origem")), interesse:A.interesse, interesse_nome:INTEREST_NAME[A.interesse]||"",
+ prazo:A.f_prazo, investimento:A.f_invest, decisor:A.f_decisor, sucesso:A.f_sucesso||"",
+ ev_nome:A.ev_nome||"", ev_data:A.ev_data||"", ev_local:A.ev_local||"", ev_tipo:A.ev_tipo||"", ev_qtd:A.ev_qtd||"", ev_edicao:A.ev_edicao||"", ev_fases:(A.ev_fases||[]).join(", "), ev_pronto:(A.ev_pronto||[]).join(", "),
+ m_medicao:A.m_medicao||"", m_dor:A.m_dor||"", m_quem:A.m_quem||"", m_momento:A.m_momento||"",
+ c_objetivo:A.c_objetivo||"", c_ideia:A.c_ideia||"", c_periodo:A.c_periodo||"",
+ g_estagio:A.g_estagio||"", g_data:A.g_data||"", g_mercado:A.g_mercado||"", g_tem:(A.g_tem||[]).join(", "),
+ ...camposIdv()
+ };
+ const p=new URLSearchParams(location.search), utm={};
+ ["utm_source","utm_medium","utm_campaign","utm_content"].forEach(k=>utm[k]=p.get(k)||"");
+ const payload={campos, respostas:rows.map(({sec,q,a})=>({sec,q,a})), utm, pagina:location.href.split("#")[0], enviado_em:new Date().toISOString()};
 
-  btn.disabled=true; btn.firstChild.textContent="Enviando... "; st.textContent="";
-  try{
-    if(LIVE){
-      const body=new URLSearchParams(); body.append("payload",JSON.stringify(payload));
-      await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body});
-    } else { await new Promise(r=>setTimeout(r,700)); console.info("[modo demonstração] payload", payload); }
-    clearDraft(); cur="done"; dir=1; render();
-    if(window.gtag) gtag("event","generate_lead",{interesse:A.interesse});
-    if(window.fbq) fbq("track","Lead");
-  }catch(err){
-    const txt=encodeURIComponent(`Olá, Curiosa! Sou ${A.nome} da ${A.empresa}. Tentei enviar o briefing pelo site sobre: ${INTEREST_NAME[A.interesse]}.`);
-    st.innerHTML=`Não conseguimos enviar agora. Suas respostas continuam salvas neste aparelho. Tente de novo em instantes ou chame no <a href="https://wa.me/${WHATS}?text=${txt}" target="_blank" rel="noopener">WhatsApp ${WHATS_TXT}</a>.`;
-    btn.disabled=false; btn.firstChild.textContent="Tentar de novo ";
-  }
+ btn.disabled=true; btn.firstChild.textContent="Enviando... "; st.textContent="";
+ try{
+ if(LIVE){
+ const body=new URLSearchParams(); body.append("payload",JSON.stringify(payload));
+ await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body});
+ } else { await new Promise(r=>setTimeout(r,700)); console.info("[modo demonstração] payload", payload); }
+ clearDraft(); cur="done"; dir=1; render();
+ if(window.gtag) gtag("event","generate_lead",{interesse:A.interesse});
+ if(window.fbq) fbq("track","Lead");
+ }catch(err){
+ const txt=encodeURIComponent(`Olá, Curiosa! Sou ${A.nome} da ${A.empresa}. Tentei enviar o briefing pelo site sobre: ${INTEREST_NAME[A.interesse]}.`);
+ st.innerHTML=`Não conseguimos enviar agora. Suas respostas continuam salvas neste aparelho. Tente de novo em instantes ou chame no <a href="https://wa.me/${WHATS}?text=${txt}" target="_blank" rel="noopener">WhatsApp ${WHATS_TXT}</a>.`;
+ btn.disabled=false; btn.firstChild.textContent="Tentar de novo ";
+ }
 }
 
 /* ===================== START ===================== */
